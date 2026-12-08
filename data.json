@@ -1,5 +1,783 @@
 [
   {
+    "id": "01M9BC7XJ1FH9JYT8CF0X7A5DG",
+    "type": "vacancy",
+    "additionalInformation": "Eine unserer DaZ-Lehrpersonen darf sich in der IWB neue Inspiration holen. Für diese Zeit suchen wir dich!\\n\\nDas erwartet dich:\\n- Eine multikulturelle Schule, die Vielfalt als Bereicherung versteht\\n- Ein offenes und hilfsbereites Team, das dich gut einführt und unterstützt\\n- Eine Schule, die nach der Haltung der Neuen Autorität arbeitet\\n\\nDu bringst ein Lehrdiplom, idealerw. mit DaZ-Erfahrung mit oder bist an der der PH im fortgeschrittenen Studium und hast Interesse? \\n\\nWir freuen uns auf dich! ",
+    "affectedTeacherIds": [],
+    "closedOrigin": null,
+    "closedTimestamp": null,
+    "closedReason": null,
+    "closedReasonDetail": null,
+    "createdTimestamp": 1796752012865,
+    "curriculum": "lehrplan21",
+    "endTimestamp": 1814400000000,
+    "grades": [
+      "secondClass",
+      "thirdClass",
+      "forthClass"
+    ],
+    "levelsDetailed": [
+      "levelLower",
+      "levelMiddle"
+    ],
+    "minimumEducationStatus": "enrolledWithBaseYear",
+    "modifiedTimestamp": 1796752012865,
+    "partialTakeoverPossible": false,
+    "pausedReason": null,
+    "pausedTimestamp": null,
+    "pensum": 24,
+    "publishTimestamp": 1796752012865,
+    "role": "subject",
+    "school": {
+      "logo": null,
+      "email": "sl.steiacher@schulen-wb.ch",
+      "address": {
+        "city": "Brüttisellen",
+        "canton": "zurich",
+        "street": "Schulhausstrasse",
+        "country": "CH",
+        "zipCode": 8306,
+        "streetNr": "7",
+        "coordinates": {
+          "lat": 47.4242065,
+          "lng": 8.6340612
+        }
+      },
+      "culture": "de-CH",
+      "website": "www.schulen-wb.ch",
+      "lastName": "Steiacher",
+      "schoolId": "v6sobOSQz0PMHtMR5OZRpVvoGOp1",
+      "firstName": "Schulleitung ",
+      "schoolName": "Steiacher",
+      "phoneNumber": "0432557607",
+      "organisationId": "IVnNNtIYfdLUaRQDSNzj",
+      "directionInformation": "Bus 787/765 ab Bahnhof Dietlikon bis Brüttisellen, obere Wangenstrasse"
+    },
+    "schoolClass": {
+      "numberOfStudents": 0,
+      "additionalInformation": null
+    },
+    "startAsOfNow": false,
+    "startTimestamp": 1809907200000,
+    "subjects": [
+      "germanAsSecondLanguage"
+    ],
+    "teachingLanguages": [
+      "de-CH"
+    ],
+    "timeTableRef": null,
+    "vacancyType": "long",
+    "workingBlocks": [
+      "mondayMorning",
+      "tuesdayMorning",
+      "wednesdayMorning",
+      "thursdayMorning",
+      "mondayAfternoon",
+      "tuesdayAfternoon"
+    ],
+    "numberOfOpenApplications": 1
+  },
+  {
+    "id": "01M9BB5C98R70Z8D83SA79JN9E",
+    "type": "vacancy",
+    "additionalInformation": "",
+    "affectedTeacherIds": [],
+    "closedOrigin": null,
+    "closedTimestamp": null,
+    "closedReason": null,
+    "closedReasonDetail": null,
+    "createdTimestamp": 1796750881064,
+    "curriculum": "lehrplan21",
+    "endTimestamp": 1796860800000,
+    "grades": [
+      "thirdClass"
+    ],
+    "levelsDetailed": [
+      "levelLower"
+    ],
+    "minimumEducationStatus": "enrolledWithBaseYear",
+    "modifiedTimestamp": 1796750881064,
+    "partialTakeoverPossible": true,
+    "pausedReason": null,
+    "pausedTimestamp": null,
+    "pensum": 8,
+    "publishTimestamp": 1796750881064,
+    "role": "subject",
+    "school": {
+      "logo": null,
+      "email": "sl.steiacher@schulen-wb.ch",
+      "address": {
+        "city": "Brüttisellen",
+        "canton": "zurich",
+        "street": "Schulhausstrasse",
+        "country": "CH",
+        "zipCode": 8306,
+        "streetNr": "7",
+        "coordinates": {
+          "lat": 47.4242065,
+          "lng": 8.6340612
+        }
+      },
+      "culture": "de-CH",
+      "website": "www.schulen-wb.ch",
+      "lastName": "Steiacher",
+      "schoolId": "v6sobOSQz0PMHtMR5OZRpVvoGOp1",
+      "firstName": "Schulleitung ",
+      "schoolName": "Steiacher",
+      "phoneNumber": "0432557607",
+      "organisationId": "IVnNNtIYfdLUaRQDSNzj",
+      "directionInformation": "Bus 787/765 ab Bahnhof Dietlikon bis Brüttisellen, obere Wangenstrasse"
+    },
+    "schoolClass": {
+      "numberOfStudents": 0,
+      "additionalInformation": null
+    },
+    "startAsOfNow": false,
+    "startTimestamp": 1796774400000,
+    "subjects": [
+      "textileAndTechnicalDesign",
+      "english",
+      "mathematics",
+      "music"
+    ],
+    "teachingLanguages": [
+      "de-CH"
+    ],
+    "timeTableRef": null,
+    "vacancyType": "short",
+    "workingBlocks": [
+      "wednesdayMorning",
+      "thursdayMorning"
+    ],
+    "numberOfOpenApplications": 0
+  },
+  {
+    "id": "01M9B4TKSVRPDNZ6GV6RHY1F4C",
+    "type": "vacancy",
+    "additionalInformation": "",
+    "affectedTeacherIds": [],
+    "closedOrigin": null,
+    "closedTimestamp": null,
+    "closedReason": null,
+    "closedReasonDetail": null,
+    "createdTimestamp": 1796744236859,
+    "curriculum": "lehrplan21",
+    "endTimestamp": 1797465600000,
+    "grades": [
+      "thirdClass",
+      "fifthClass"
+    ],
+    "levelsDetailed": [
+      "levelLower",
+      "levelMiddle"
+    ],
+    "minimumEducationStatus": "enrolledWithBaseYear",
+    "modifiedTimestamp": 1796744236859,
+    "partialTakeoverPossible": false,
+    "pausedReason": null,
+    "pausedTimestamp": null,
+    "pensum": 9,
+    "publishTimestamp": 1796744236859,
+    "role": "subject",
+    "school": {
+      "logo": null,
+      "email": "claudio.bischoff@schule-duebendorf.ch",
+      "address": {
+        "city": "Dübendorf",
+        "canton": "zurich",
+        "street": "Sonnentalstrasse",
+        "country": "CH",
+        "zipCode": 8600,
+        "streetNr": "15a",
+        "coordinates": {
+          "lat": 47.39725350000001,
+          "lng": 8.6019091
+        }
+      },
+      "culture": "de-CH",
+      "website": "https://www.schule-duebendorf.ch/birchlen/107",
+      "lastName": "Bischoff",
+      "schoolId": "3U7TWpeu31McYowqk9DDGnKhgDk1",
+      "firstName": "Claudio",
+      "schoolName": "Schule Birchlen / Three Point",
+      "phoneNumber": "079 679 46 02",
+      "organisationId": "01K1ZFY7G3ZBNY37BY8B3T8E2Y",
+      "directionInformation": "Die Schule Three Point liegt unmittelbar neben dem Bahnhof Stettbach."
+    },
+    "schoolClass": {
+      "numberOfStudents": 0,
+      "additionalInformation": null
+    },
+    "startAsOfNow": false,
+    "startTimestamp": 1796860800000,
+    "subjects": [
+      "german",
+      "mathematics",
+      "germanAsSecondLanguage"
+    ],
+    "teachingLanguages": [
+      "de-CH"
+    ],
+    "timeTableRef": null,
+    "vacancyType": "short",
+    "workingBlocks": [
+      "mondayMorning",
+      "thursdayMorning",
+      "thursdayAfternoon"
+    ],
+    "numberOfOpenApplications": 0
+  },
+  {
+    "id": "01M9B209PNS44EXDD6HQXF9QD7",
+    "type": "vacancy",
+    "additionalInformation": "",
+    "affectedTeacherIds": [],
+    "closedOrigin": null,
+    "closedTimestamp": null,
+    "closedReason": null,
+    "closedReasonDetail": null,
+    "createdTimestamp": 1796741277397,
+    "curriculum": "lehrplan21",
+    "endTimestamp": 1797465600000,
+    "grades": [
+      "secondClass",
+      "thirdClass",
+      "fifthClass",
+      "sixthClass"
+    ],
+    "levelsDetailed": [
+      "levelLower",
+      "levelMiddle"
+    ],
+    "minimumEducationStatus": "enrolledWithBaseYear",
+    "modifiedTimestamp": 1796741277397,
+    "partialTakeoverPossible": true,
+    "pausedReason": null,
+    "pausedTimestamp": null,
+    "pensum": 20,
+    "publishTimestamp": 1796741277397,
+    "role": "subject",
+    "school": {
+      "logo": null,
+      "email": "schulleitungeselriet@schule-ilef.ch",
+      "address": {
+        "city": "Effretikon",
+        "canton": "zurich",
+        "street": "Sportplatzstrasse",
+        "country": "Schweiz",
+        "zipCode": 8307,
+        "streetNr": "7",
+        "coordinates": {
+          "lat": 47.4233745,
+          "lng": 8.7006711
+        }
+      },
+      "culture": "de-CH",
+      "website": "www.schule-ilef.ch",
+      "lastName": "Städeli",
+      "schoolId": "2zlIjXPW7HVoYObJsmkrI4TsIX33",
+      "firstName": "Seraina",
+      "schoolName": "Schule Eselriet",
+      "phoneNumber": "079 732 68 57",
+      "organisationId": "aFYUMrhRFPlSgDs7X3hQ",
+      "directionInformation": "Das Schulhaus ist gut mit dem ÖV erreichbar. Auch stehen Gratisparkplätze zur Verfügung."
+    },
+    "schoolClass": {
+      "numberOfStudents": 0,
+      "additionalInformation": null
+    },
+    "startAsOfNow": true,
+    "startTimestamp": 1796688000000,
+    "subjects": [
+      "textileAndTechnicalDesign"
+    ],
+    "teachingLanguages": [
+      "de-CH"
+    ],
+    "timeTableRef": null,
+    "vacancyType": "short",
+    "workingBlocks": [
+      "mondayMorning",
+      "tuesdayMorning",
+      "wednesdayMorning",
+      "thursdayMorning",
+      "tuesdayAfternoon",
+      "thursdayAfternoon"
+    ],
+    "numberOfOpenApplications": 1
+  },
+  {
+    "id": "01M9B10CPM6ZZE7X25H7PT5905",
+    "type": "vacancy",
+    "additionalInformation": "Vertretung für eine erkrankte Fachlehrperson.",
+    "affectedTeacherIds": [],
+    "closedOrigin": null,
+    "closedTimestamp": null,
+    "closedReason": null,
+    "closedReasonDetail": null,
+    "createdTimestamp": 1796740231892,
+    "curriculum": "lehrplan21",
+    "endTimestamp": 1808438400000,
+    "grades": [
+      "thirdClass",
+      "forthClass",
+      "sixthClass"
+    ],
+    "levelsDetailed": [
+      "levelLower",
+      "levelMiddle"
+    ],
+    "minimumEducationStatus": "enrolledWithBaseYear",
+    "modifiedTimestamp": 1796740231892,
+    "partialTakeoverPossible": false,
+    "pausedReason": null,
+    "pausedTimestamp": null,
+    "pensum": 20,
+    "publishTimestamp": 1796740231892,
+    "role": "subject",
+    "school": {
+      "logo": {
+        "logoUrl": "public_schools/wSx7qcAezkUUobMGtuZhQObjpXp2/logos/5902633c-3865-4cb2-a21e-1f2b7580f29f.jpg",
+        "blurhash": "LfONB[xu~q?bxuWBj[t7~qWBt7WB",
+        "cloudflareId": "school:wSx7qcAezkUUobMGtuZhQObjpXp2:5902633c-3865-4cb2-a21e-1f2b7580f29f.jpg"
+      },
+      "email": "alexander.schatt@schulethalwil.ch",
+      "address": {
+        "city": "Thalwil",
+        "canton": "zurich",
+        "street": "Alte Landstrasse ",
+        "country": "CH",
+        "zipCode": 8800,
+        "streetNr": "124/148",
+        "coordinates": {
+          "lat": 47.29344890000001,
+          "lng": 8.5646899
+        }
+      },
+      "culture": "de-CH",
+      "website": "www.schulethalwil.ch/ludretikon-schwandel/unsere-schule/aktuelles/p-135/",
+      "lastName": "Schatt",
+      "schoolId": "wSx7qcAezkUUobMGtuZhQObjpXp2",
+      "firstName": "Alexander",
+      "schoolName": "Ludretikon-Schwandel",
+      "phoneNumber": "044 723 25 53",
+      "organisationId": "YKAK9aP7js7r4VTR4hFd",
+      "directionInformation": ""
+    },
+    "schoolClass": {
+      "numberOfStudents": 0,
+      "additionalInformation": "Lektionenverteilung siehe Stundenplan."
+    },
+    "startAsOfNow": false,
+    "startTimestamp": 1799020800000,
+    "subjects": [
+      "english",
+      "religionsCulturesEthics",
+      "mediaAndComputerScience",
+      "german",
+      "natureHumanSociety",
+      "mathematics",
+      "music"
+    ],
+    "teachingLanguages": [
+      "de-CH"
+    ],
+    "timeTableRef": "vacancies/01M9B10CPM6ZZE7X25H7PT5905/timeTables/39fa48d1-d0c7-4576-a826-0fc6c323dad5.pdf",
+    "vacancyType": "long",
+    "workingBlocks": [
+      "tuesdayMorning",
+      "wednesdayMorning",
+      "thursdayMorning",
+      "fridayMorning",
+      "tuesdayAfternoon",
+      "thursdayAfternoon",
+      "fridayAfternoon"
+    ],
+    "numberOfOpenApplications": 0
+  },
+  {
+    "id": "01M9B08SFKAK6CT03FQWQVG7FC",
+    "type": "vacancy",
+    "additionalInformation": "Du unterrichtest als Klassenlehrperson und übernimmst auch den IF- und DaZ-Unterricht in der Klasse. Wenn du als KLP unterrichtest hast du entweder eine Assistenz in der Klasse oder Halbklassenunterricht.  Deine Stellenpartnerin unterstützt dich auch gerne.",
+    "affectedTeacherIds": [],
+    "closedOrigin": null,
+    "closedTimestamp": null,
+    "closedReason": null,
+    "closedReasonDetail": null,
+    "createdTimestamp": 1796739458547,
+    "curriculum": "lehrplan21",
+    "endTimestamp": 1802390400000,
+    "grades": [
+      "firstClass"
+    ],
+    "levelsDetailed": [
+      "levelLower"
+    ],
+    "minimumEducationStatus": "enrolledWithBaseYear",
+    "modifiedTimestamp": 1796739458547,
+    "partialTakeoverPossible": false,
+    "pausedReason": null,
+    "pausedTimestamp": null,
+    "pensum": 20,
+    "publishTimestamp": 1796739458547,
+    "role": "class",
+    "school": {
+      "logo": null,
+      "email": "martina.launer@schule-duebendorf.ch",
+      "address": {
+        "city": "Dübendorf",
+        "canton": "zurich",
+        "street": "Schulhausstrasse",
+        "country": "CH",
+        "zipCode": 8600,
+        "streetNr": "5",
+        "coordinates": {
+          "lat": 47.3971923,
+          "lng": 8.6199016
+        }
+      },
+      "culture": "de-CH",
+      "website": "https://www.schule-duebendorf.ch/dorf/3310",
+      "lastName": "Launer",
+      "schoolId": "01KN1EAW3QNZVRD2JTWREF8X8Z",
+      "firstName": "Martina",
+      "schoolName": "Schule Dorf",
+      "phoneNumber": "044 821 09 85",
+      "organisationId": "01K1ZFY7G3ZBNY37BY8B3T8E2Y",
+      "directionInformation": "Die Schule ist gut mit ÖV erreichbar."
+    },
+    "schoolClass": {
+      "numberOfStudents": 21,
+      "additionalInformation": "Eine fröhliche und gut geführte Klasse wartet auf dich."
+    },
+    "startAsOfNow": false,
+    "startTimestamp": 1800921600000,
+    "subjects": [
+      "german",
+      "sports",
+      "natureHumanSociety",
+      "mathematics",
+      "germanAsSecondLanguage",
+      "if"
+    ],
+    "teachingLanguages": [
+      "de-CH"
+    ],
+    "timeTableRef": null,
+    "vacancyType": "long",
+    "workingBlocks": [
+      "tuesdayMorning",
+      "wednesdayMorning",
+      "thursdayMorning",
+      "fridayMorning",
+      "tuesdayAfternoon",
+      "fridayAfternoon"
+    ],
+    "numberOfOpenApplications": 1
+  },
+  {
+    "id": "01M9AK8KDQG4JRDQNQD65PJYNK",
+    "type": "vacancy",
+    "additionalInformation": "Überschaubares, eher ländlich gelegenes Schulhaus mit Jahrgangsklassen und zweckmässigen, separaten Räumen, um auch in Gruppen zu arbeiten. Wir haben eine moderne, fortschrittliche und gut gepflegte Infrastruktur mit persönlichen Notebooks, ActiveBoards und einer 1:1-Austattung iPads für die Lernenden.",
+    "affectedTeacherIds": [],
+    "closedOrigin": null,
+    "closedTimestamp": null,
+    "closedReason": null,
+    "closedReasonDetail": null,
+    "createdTimestamp": 1796725820855,
+    "curriculum": "lehrplan21",
+    "endTimestamp": 1801094400000,
+    "grades": [
+      "fifthClass"
+    ],
+    "levelsDetailed": [
+      "levelMiddle"
+    ],
+    "minimumEducationStatus": "enrolledWithBaseYear",
+    "modifiedTimestamp": 1796725820855,
+    "partialTakeoverPossible": false,
+    "pausedReason": null,
+    "pausedTimestamp": null,
+    "pensum": 6,
+    "publishTimestamp": 1796725820855,
+    "role": "subject",
+    "school": {
+      "logo": null,
+      "email": "patrik.marthaler@schulehinwil.ch",
+      "address": {
+        "city": "Hinwil",
+        "canton": "zurich",
+        "street": "Schulhausstrasse ",
+        "country": "CH",
+        "zipCode": 8340,
+        "streetNr": "10",
+        "coordinates": {
+          "lat": 47.2884587,
+          "lng": 8.8527069
+        }
+      },
+      "culture": "de-CH",
+      "website": "https://www.schulehinwil.ch/aussenwachten/schulleben/kurzportrait/p-322/",
+      "lastName": "Marthaler",
+      "schoolId": "01K4W945ERCCE7B3YK539VB13Q",
+      "firstName": "Patrik",
+      "schoolName": "Aussenwachten",
+      "phoneNumber": "043 843 25 66",
+      "organisationId": "gLS7SROqigIRllYWxm6D",
+      "directionInformation": ""
+    },
+    "schoolClass": {
+      "numberOfStudents": 19,
+      "additionalInformation": "Die 19-Kinder-starke Jahrgangsklasse ist sehr gut geführt und der Alltag mit durchdachten Regeln, Ritualen und Routinen strukturiert. Die Klassenlehrperson legt einen starken Fokus auf Teambildung und Eigenverantwortung, was sich positiv in den interessierten, motivierten und selbstständigen Lernenden zeigt.\\nAusserdem nimmt die Klasse regelmässig an Sportwettbewerben teil und hat durch die Sportspiele gelernt, ein faires Miteinander zu entwickeln und zu pflegen. "
+    },
+    "startAsOfNow": false,
+    "startTimestamp": 1799280000000,
+    "subjects": [
+      "english",
+      "religionsCulturesEthics",
+      "music",
+      "fineArts"
+    ],
+    "teachingLanguages": [
+      "de-CH"
+    ],
+    "timeTableRef": null,
+    "vacancyType": "long",
+    "workingBlocks": [
+      "thursdayMorning",
+      "thursdayAfternoon"
+    ],
+    "numberOfOpenApplications": 1
+  },
+  {
+    "id": "01M9AFNFTR53JACH8YDS2V1AM7",
+    "type": "vacancy",
+    "additionalInformation": "✨ Für unsere Schule suchen wir eine Fachlehrperson, die den Freitagmorgen in der 3. Klasse übernimmt und am Dienstagnachmittag den Projektunterricht in der Unterstufe begleitet:\\n\\nDienstagnachmittag (2 WL): Begleitung des Projektunterrichts in der Unterstufe\\nFreitagmorgen (4 WL): Übernahme einer Fachlehrpersonenfunktion mit Unterricht in Deutsch, Mathematik, Musik und Bewegung & Sport\\n\\nWir freuen uns auf dich!",
+    "affectedTeacherIds": [],
+    "closedOrigin": null,
+    "closedTimestamp": null,
+    "closedReason": null,
+    "closedReasonDetail": null,
+    "createdTimestamp": 1796722048856,
+    "curriculum": "lehrplan21",
+    "endTimestamp": 1815696000000,
+    "grades": [
+      "thirdClass"
+    ],
+    "levelsDetailed": [
+      "levelLower"
+    ],
+    "minimumEducationStatus": "enrolledWithBaseYear",
+    "modifiedTimestamp": 1796722048856,
+    "partialTakeoverPossible": false,
+    "pausedReason": null,
+    "pausedTimestamp": null,
+    "pensum": 6,
+    "publishTimestamp": 1796722048856,
+    "role": "subject",
+    "school": {
+      "logo": null,
+      "email": "sl.steiacher@schulen-wb.ch",
+      "address": {
+        "city": "Brüttisellen",
+        "canton": "zurich",
+        "street": "Schulhausstrasse",
+        "country": "CH",
+        "zipCode": 8306,
+        "streetNr": "7",
+        "coordinates": {
+          "lat": 47.4242065,
+          "lng": 8.6340612
+        }
+      },
+      "culture": "de-CH",
+      "website": "www.schulen-wb.ch",
+      "lastName": "Steiacher",
+      "schoolId": "v6sobOSQz0PMHtMR5OZRpVvoGOp1",
+      "firstName": "Schulleitung ",
+      "schoolName": "Steiacher",
+      "phoneNumber": "0432557607",
+      "organisationId": "IVnNNtIYfdLUaRQDSNzj",
+      "directionInformation": "Bus 787/765 ab Bahnhof Dietlikon bis Brüttisellen, obere Wangenstrasse"
+    },
+    "schoolClass": {
+      "numberOfStudents": 0,
+      "additionalInformation": null
+    },
+    "startAsOfNow": false,
+    "startTimestamp": 1799107200000,
+    "subjects": [
+      "project",
+      "german",
+      "mathematics",
+      "music",
+      "sports"
+    ],
+    "teachingLanguages": [
+      "de-CH"
+    ],
+    "timeTableRef": null,
+    "vacancyType": "long",
+    "workingBlocks": [
+      "fridayMorning",
+      "tuesdayAfternoon"
+    ],
+    "numberOfOpenApplications": 0
+  },
+  {
+    "id": "01M9AEQX3TZV9RJX6WYBTXQZR3",
+    "type": "vacancy",
+    "additionalInformation": "4 Teamteaching\\n6 DaZ",
+    "affectedTeacherIds": [],
+    "closedOrigin": null,
+    "closedTimestamp": null,
+    "closedReason": null,
+    "closedReasonDetail": null,
+    "createdTimestamp": 1796721079418,
+    "curriculum": "lehrplan21",
+    "endTimestamp": 1802390400000,
+    "grades": [
+      "fifthClass",
+      "sixthClass"
+    ],
+    "levelsDetailed": [
+      "levelMiddle"
+    ],
+    "minimumEducationStatus": "enrolledWithBaseYear",
+    "modifiedTimestamp": 1796721079418,
+    "partialTakeoverPossible": true,
+    "pausedReason": null,
+    "pausedTimestamp": null,
+    "pensum": 19,
+    "publishTimestamp": 1796721079418,
+    "role": "subject",
+    "school": {
+      "logo": null,
+      "email": "angelina.dinunzio@schulen.zuerich.ch",
+      "address": {
+        "city": "Zürich",
+        "canton": "zurich",
+        "street": "Limmatstrasse",
+        "country": "CH",
+        "zipCode": 8005,
+        "streetNr": "176",
+        "coordinates": {
+          "lat": 47.38620539999999,
+          "lng": 8.5301241
+        }
+      },
+      "culture": "de-CH",
+      "website": "https://www.stadt-zuerich.ch/schulen/de/kornhaus.html",
+      "lastName": "Di Nunzio",
+      "schoolId": "qvbjZ7e8QqYLmIG59l1Q6zBcvRY2",
+      "firstName": "Angelina",
+      "schoolName": "Schule Kornhaus",
+      "phoneNumber": "044 413 33 02",
+      "organisationId": "ds5fbg4Ys9Ebbj7Xl4Mx",
+      "directionInformation": ""
+    },
+    "schoolClass": {
+      "numberOfStudents": 20,
+      "additionalInformation": ""
+    },
+    "startAsOfNow": false,
+    "startTimestamp": 1799020800000,
+    "subjects": [
+      "germanAsSecondLanguage",
+      "classAssistance",
+      "music",
+      "religionsCulturesEthics",
+      "sports",
+      "fineArts"
+    ],
+    "teachingLanguages": [
+      "de-CH"
+    ],
+    "timeTableRef": null,
+    "vacancyType": "long",
+    "workingBlocks": [
+      "tuesdayMorning",
+      "thursdayMorning",
+      "fridayMorning",
+      "tuesdayAfternoon",
+      "thursdayAfternoon",
+      "fridayAfternoon"
+    ],
+    "numberOfOpenApplications": 2
+  },
+  {
+    "id": "01M9A52X0S87MTYRV3CXQRQEX6",
+    "type": "vacancy",
+    "additionalInformation": " Bitte bei Jael Shemley melden: 078 641 68 72",
+    "affectedTeacherIds": [],
+    "closedOrigin": null,
+    "closedTimestamp": null,
+    "closedReason": null,
+    "closedReasonDetail": null,
+    "createdTimestamp": 1796710954009,
+    "curriculum": "lehrplan21",
+    "endTimestamp": 1796688000000,
+    "grades": [
+      "secondClass"
+    ],
+    "levelsDetailed": [
+      "levelLower"
+    ],
+    "minimumEducationStatus": "enrolledWithBaseYear",
+    "modifiedTimestamp": 1796710954009,
+    "partialTakeoverPossible": false,
+    "pausedReason": null,
+    "pausedTimestamp": null,
+    "pensum": 4,
+    "publishTimestamp": 1796710954009,
+    "role": "class",
+    "school": {
+      "logo": null,
+      "email": "jens.dombrowsky@schulen.zuerich.ch",
+      "address": {
+        "city": "Zürich",
+        "canton": "zurich",
+        "street": "Mühlebachstrasse",
+        "country": "CH",
+        "zipCode": 8008,
+        "streetNr": "180",
+        "coordinates": {
+          "lat": 47.3557588,
+          "lng": 8.558963600000002
+        }
+      },
+      "culture": "de-CH",
+      "website": "https://www.stadt-zuerich.ch/schulen/de/kartaus.html",
+      "lastName": "Dombrowsky",
+      "schoolId": "uPebnhaVVRfclFbqyy0hcdqiSMl2",
+      "firstName": "Jens",
+      "schoolName": "Kartaus-Münchhalde",
+      "phoneNumber": "078 641 68 72",
+      "organisationId": "01K9Q01ECP78F582A1SW64FW22",
+      "directionInformation": ""
+    },
+    "schoolClass": {
+      "numberOfStudents": 0,
+      "additionalInformation": "🔥 Vikariar für heute geaucht von 8.00-1155 Uhr an der 2. Kl. Münchhalde B (Halbklasse)  heute ist auch noch zusätzlich Weihnachtssingprobe im Schulhaus mit allen  Kindern und LP"
+    },
+    "startAsOfNow": true,
+    "startTimestamp": 1796688000000,
+    "subjects": [
+      "natureHumanSociety",
+      "music",
+      "german"
+    ],
+    "teachingLanguages": [
+      "de-CH"
+    ],
+    "timeTableRef": null,
+    "vacancyType": "short",
+    "workingBlocks": [
+      "mondayMorning"
+    ],
+    "numberOfOpenApplications": 0
+  },
+  {
     "id": "01M98XY906VZDE1ZV0YZDNAX5E",
     "type": "vacancy",
     "additionalInformation": "Der Unterricht startet um 13:30 und geht bis 15:05. \\nIn der 2. Lektion ist die SHP ebenfalls anwesend. ",
@@ -103,24 +881,24 @@
       "logo": null,
       "email": "alexia.jaggi@schule-opfikon.ch",
       "address": {
-        "city": "Opfikon",
+        "city": "Glattpark (Opfikon)",
         "canton": "zurich",
-        "street": "Giebeleichstrasse ",
-        "country": "Schweiz",
+        "street": "Dufaux-Strasse",
+        "country": "CH",
         "zipCode": 8152,
-        "streetNr": "48",
+        "streetNr": "20",
         "coordinates": {
-          "lat": 47.4280201,
-          "lng": 8.5651748
+          "lat": 47.421276299999995,
+          "lng": 8.5609275
         }
       },
       "culture": "de-CH",
-      "website": "https://www.schule-opfikon.ch/laettenwiesen/unsere-schule/ueber-uns/p-194/",
+      "website": "",
       "lastName": "Jaggi",
       "schoolId": "LwBvRGYvx8aIJ633oOcQZy0jOYr1",
       "firstName": "Aléxia",
-      "schoolName": "Schulhaus Lättenwiesen",
-      "phoneNumber": "044 572 8275",
+      "schoolName": "Primarschule Glattpark",
+      "phoneNumber": "044 572 8029",
       "organisationId": "5sjrDgZdp6xcO8L0XcSR",
       "directionInformation": ""
     },
@@ -149,243 +927,6 @@
       "fridayAfternoon"
     ],
     "numberOfOpenApplications": 0
-  },
-  {
-    "id": "01M98P8X3G82E78X4JK66ZHQCY",
-    "type": "vacancy",
-    "additionalInformation": "",
-    "affectedTeacherIds": [],
-    "closedOrigin": null,
-    "closedTimestamp": null,
-    "closedReason": null,
-    "closedReasonDetail": null,
-    "createdTimestamp": 1796661867632,
-    "curriculum": "lehrplan21",
-    "endTimestamp": 1796688000000,
-    "grades": [
-      "secondClass"
-    ],
-    "levelsDetailed": [
-      "levelLower"
-    ],
-    "minimumEducationStatus": "enrolledWithBaseYear",
-    "modifiedTimestamp": 1796661867632,
-    "partialTakeoverPossible": false,
-    "pausedReason": null,
-    "pausedTimestamp": null,
-    "pensum": 7,
-    "publishTimestamp": 1796661867632,
-    "role": "class",
-    "school": {
-      "logo": null,
-      "email": "viviane.farinha@schulen.zuerich.ch",
-      "address": {
-        "city": "Zürich",
-        "canton": "zurich",
-        "street": "Bullingerstrasse",
-        "country": "CH",
-        "zipCode": 8004,
-        "streetNr": "62",
-        "coordinates": {
-          "lat": 47.382478299999995,
-          "lng": 8.5101199
-        }
-      },
-      "culture": "de-CH",
-      "website": "https://www.stadt-zuerich.ch/schulen/de/hardau.html",
-      "lastName": "Farinha",
-      "schoolId": "WDvIjUzZE5gJPCfSOJO6n5YhnYi2",
-      "firstName": "Viviane",
-      "schoolName": "Hardau",
-      "phoneNumber": "0444131666",
-      "organisationId": "ds5fbg4Ys9Ebbj7Xl4Mx",
-      "directionInformation": "Sehr zentral und gut an den ÖV angebunden. Über Bhf. Hardbrücke, Bhf. Altstetten oder Albisriederplatz erreichbar. "
-    },
-    "schoolClass": {
-      "numberOfStudents": 0,
-      "additionalInformation": null
-    },
-    "startAsOfNow": false,
-    "startTimestamp": 1796688000000,
-    "subjects": [
-      "german",
-      "mathematics",
-      "music",
-      "swimming",
-      "otherSubject"
-    ],
-    "teachingLanguages": [
-      "de-CH"
-    ],
-    "timeTableRef": null,
-    "vacancyType": "short",
-    "workingBlocks": [
-      "tuesdayMorning",
-      "tuesdayAfternoon"
-    ],
-    "numberOfOpenApplications": 0
-  },
-  {
-    "id": "01M98K3B59BNGSCA2JKAXX68S1",
-    "type": "vacancy",
-    "additionalInformation": "Dienstagmorgen: Zivi\\ Mittwochmorgen: KLA",
-    "affectedTeacherIds": [],
-    "closedOrigin": null,
-    "closedTimestamp": null,
-    "closedReason": null,
-    "closedReasonDetail": null,
-    "createdTimestamp": 1796658539689,
-    "curriculum": "lehrplan21",
-    "endTimestamp": 1797379200000,
-    "grades": [
-      "firstClass",
-      "secondClass",
-      "thirdClass",
-      "forthClass"
-    ],
-    "levelsDetailed": [
-      "levelLower",
-      "levelMiddle"
-    ],
-    "minimumEducationStatus": "enrolledWithBaseYear",
-    "modifiedTimestamp": 1796658539689,
-    "partialTakeoverPossible": true,
-    "pausedReason": null,
-    "pausedTimestamp": null,
-    "pensum": 16,
-    "publishTimestamp": 1796658539689,
-    "role": "subject",
-    "school": {
-      "logo": null,
-      "email": "alexandra.boeni@schule-eglisau.ch",
-      "address": {
-        "city": "Eglisau",
-        "canton": "zurich",
-        "street": "Obergass",
-        "country": "CH",
-        "zipCode": 8193,
-        "streetNr": "57",
-        "coordinates": {
-          "lat": 47.5756372,
-          "lng": 8.526091599999999
-        }
-      },
-      "culture": "de-CH",
-      "website": "www.schule-eglisau.ch",
-      "lastName": "Böni",
-      "schoolId": "yj3359TXBtUWfL3OGLdVViz1IdI2",
-      "firstName": "Alexandra",
-      "schoolName": "Primarschule Städtli ",
-      "phoneNumber": "0799446725",
-      "organisationId": "nwpBXA3iskblFPfZsbgM",
-      "directionInformation": ""
-    },
-    "schoolClass": {
-      "numberOfStudents": 0,
-      "additionalInformation": "TTG Unterricht in Halbklassen\\ 1.-4. Klasse"
-    },
-    "startAsOfNow": false,
-    "startTimestamp": 1797206400000,
-    "subjects": [
-      "textileAndTechnicalDesign"
-    ],
-    "teachingLanguages": [
-      "de-CH"
-    ],
-    "timeTableRef": "vacancies/01M98K3B59BNGSCA2JKAXX68S1/timeTables/77aeab13-4ea5-4ce9-b809-c214da80ad0c.pdf",
-    "vacancyType": "short",
-    "workingBlocks": [
-      "mondayMorning",
-      "tuesdayMorning",
-      "wednesdayMorning",
-      "mondayAfternoon",
-      "tuesdayAfternoon"
-    ],
-    "numberOfOpenApplications": 1
-  },
-  {
-    "id": "01M98K1AQVTEWKRW76TKP955NV",
-    "type": "vacancy",
-    "additionalInformation": "Planung vorhanden. ",
-    "affectedTeacherIds": [],
-    "closedOrigin": null,
-    "closedTimestamp": null,
-    "closedReason": null,
-    "closedReasonDetail": null,
-    "createdTimestamp": 1796658473723,
-    "curriculum": "lehrplan21",
-    "endTimestamp": 1799280000000,
-    "grades": [
-      "sixthClass"
-    ],
-    "levelsDetailed": [
-      "levelMiddle"
-    ],
-    "minimumEducationStatus": "enrolledWithBaseYear",
-    "modifiedTimestamp": 1796658473723,
-    "partialTakeoverPossible": false,
-    "pausedReason": null,
-    "pausedTimestamp": null,
-    "pensum": 24,
-    "publishTimestamp": 1796658473723,
-    "role": "class",
-    "school": {
-      "logo": null,
-      "email": "evi.kalman@schule-maur.ch",
-      "address": {
-        "city": "Ebmatingen",
-        "canton": "zurich",
-        "street": "Leeacherstrasse ",
-        "country": "CH",
-        "zipCode": 8123,
-        "streetNr": "6",
-        "coordinates": {
-          "lat": 47.3530192,
-          "lng": 8.6375373
-        }
-      },
-      "culture": "de-CH",
-      "website": "www.schule-maur.ch",
-      "lastName": "Kalman",
-      "schoolId": "01KFFXMZDN5GPAW3RCWYE2J9NC",
-      "firstName": "Evi",
-      "schoolName": "Schulhaus Leeacher",
-      "phoneNumber": "044 982 29 26",
-      "organisationId": "Fkxpzbp2EvZKH6Ff6uVV",
-      "directionInformation": ""
-    },
-    "schoolClass": {
-      "numberOfStudents": 16,
-      "additionalInformation": null
-    },
-    "startAsOfNow": false,
-    "startTimestamp": 1799020800000,
-    "subjects": [
-      "german",
-      "french",
-      "music",
-      "sports",
-      "mathematics",
-      "natureHumanSociety",
-      "textileAndTechnicalDesign",
-      "religionsCulturesEthics",
-      "mediaAndComputerScience"
-    ],
-    "teachingLanguages": [
-      "de-CH"
-    ],
-    "timeTableRef": null,
-    "vacancyType": "short",
-    "workingBlocks": [
-      "mondayMorning",
-      "tuesdayMorning",
-      "wednesdayMorning",
-      "thursdayMorning",
-      "mondayAfternoon",
-      "tuesdayAfternoon",
-      "thursdayAfternoon"
-    ],
-    "numberOfOpenApplications": 3
   },
   {
     "id": "01M98J9CN9TVY821G4FE6BX5YW",
@@ -459,82 +1000,6 @@
     "numberOfOpenApplications": 0
   },
   {
-    "id": "01M98HH6F401GWT18346X95QH5",
-    "type": "vacancy",
-    "additionalInformation": "Die Lehrperson steht für eine sorgfältige Übergabe zur Verfügung. ",
-    "affectedTeacherIds": [],
-    "closedOrigin": null,
-    "closedTimestamp": null,
-    "closedReason": null,
-    "closedReasonDetail": null,
-    "createdTimestamp": 1796656896484,
-    "curriculum": "lehrplan21",
-    "endTimestamp": 1797552000000,
-    "grades": [
-      "firstClass",
-      "secondClass"
-    ],
-    "levelsDetailed": [
-      "levelLower"
-    ],
-    "minimumEducationStatus": "enrolledWithBaseYear",
-    "modifiedTimestamp": 1796656896484,
-    "partialTakeoverPossible": false,
-    "pausedReason": null,
-    "pausedTimestamp": null,
-    "pensum": 20,
-    "publishTimestamp": 1796656896484,
-    "role": "subject",
-    "school": {
-      "logo": null,
-      "email": "mirjam.bodul@schulen.zuerich.ch",
-      "address": {
-        "city": "Zürich",
-        "canton": "zurich",
-        "street": "Badenerstrasse",
-        "country": "CH",
-        "zipCode": 8048,
-        "streetNr": "618",
-        "coordinates": {
-          "lat": 47.38720379999999,
-          "lng": 8.494572999999999
-        }
-      },
-      "culture": "de-CH",
-      "website": "https://www.stadt-zuerich.ch/schulen/de/kappeli_primar.html",
-      "lastName": "Bodul",
-      "schoolId": "01KP82JZG38W0ND76AYGMARVXY",
-      "firstName": "Mirjam",
-      "schoolName": "Kappeli Primar",
-      "phoneNumber": "044 413 29 03",
-      "organisationId": "01KP82JZFR5BRV3TDN6A42ASGT",
-      "directionInformation": ""
-    },
-    "schoolClass": {
-      "numberOfStudents": 20,
-      "additionalInformation": "DaZ an 4 verschiedenen Klassen. "
-    },
-    "startAsOfNow": false,
-    "startTimestamp": 1797292800000,
-    "subjects": [
-      "germanAsSecondLanguage"
-    ],
-    "teachingLanguages": [
-      "de-CH"
-    ],
-    "timeTableRef": "vacancies/01M98HH6F401GWT18346X95QH5/timeTables/76f997c6-96e2-47e2-8abb-f80748eed281.pdf",
-    "vacancyType": "short",
-    "workingBlocks": [
-      "tuesdayMorning",
-      "wednesdayMorning",
-      "thursdayMorning",
-      "fridayMorning",
-      "tuesdayAfternoon",
-      "thursdayAfternoon"
-    ],
-    "numberOfOpenApplications": 1
-  },
-  {
     "id": "01M98GN5HNDVWQGRXN4JJH0K3W",
     "type": "vacancy",
     "additionalInformation": "",
@@ -604,155 +1069,6 @@
       "tuesdayAfternoon"
     ],
     "numberOfOpenApplications": 1
-  },
-  {
-    "id": "01M98DXNPZ6VMCKBQBWK4SF85V",
-    "type": "vacancy",
-    "additionalInformation": "",
-    "affectedTeacherIds": [],
-    "closedOrigin": null,
-    "closedTimestamp": null,
-    "closedReason": null,
-    "closedReasonDetail": null,
-    "createdTimestamp": 1796653111007,
-    "curriculum": "lehrplan21",
-    "endTimestamp": 1796688000000,
-    "grades": [
-      "forthClass",
-      "fifthClass",
-      "sixthClass"
-    ],
-    "levelsDetailed": [
-      "levelMiddle"
-    ],
-    "minimumEducationStatus": "enrolledWithBaseYear",
-    "modifiedTimestamp": 1796653111007,
-    "partialTakeoverPossible": true,
-    "pausedReason": null,
-    "pausedTimestamp": null,
-    "pensum": 6,
-    "publishTimestamp": 1796653111007,
-    "role": "class",
-    "school": {
-      "logo": null,
-      "email": "schulleitung.ruemelbach@psruemlang.ch",
-      "address": {
-        "city": "Rümlang",
-        "canton": "zurich",
-        "street": "Rümelbachstrasse ",
-        "country": "Schweiz",
-        "zipCode": 8153,
-        "streetNr": "30",
-        "coordinates": {
-          "lat": 47.4465563,
-          "lng": 8.5345593
-        }
-      },
-      "culture": "de-CH",
-      "website": "www.psruemlang.ch",
-      "lastName": "Rümelbach",
-      "schoolId": "eU54hNc32QUxa1YLGzvnVz7wGEp1",
-      "firstName": "Schule",
-      "schoolName": "Schule Rümelbach",
-      "phoneNumber": "043 211 20 44",
-      "organisationId": "VOOZdWP91gOOxsJhsS8g",
-      "directionInformation": ""
-    },
-    "schoolClass": {
-      "numberOfStudents": 0,
-      "additionalInformation": "Liebe Vikare. Ist jemand IT Affin? Wir brauchen für morgen 6L jemanden für unser Filmwerkstatt an unserer Projektwoche jemanden. Wer hat Lust. Es wir telefonisch instruiert. Liebe Grüsse Andrea"
-    },
-    "startAsOfNow": false,
-    "startTimestamp": 1796688000000,
-    "subjects": [
-      "mediaAndComputerScience"
-    ],
-    "teachingLanguages": [
-      "de-CH"
-    ],
-    "timeTableRef": null,
-    "vacancyType": "short",
-    "workingBlocks": [
-      "tuesdayMorning",
-      "tuesdayAfternoon"
-    ],
-    "numberOfOpenApplications": 0
-  },
-  {
-    "id": "01M98DB7S4MKAH92ZM6Q4EEWFG",
-    "type": "vacancy",
-    "additionalInformation": "",
-    "affectedTeacherIds": [],
-    "closedOrigin": null,
-    "closedTimestamp": null,
-    "closedReason": null,
-    "closedReasonDetail": null,
-    "createdTimestamp": 1796652506916,
-    "curriculum": "lehrplan21",
-    "endTimestamp": 1796860800000,
-    "grades": [
-      "fifthClass",
-      "sixthClass"
-    ],
-    "levelsDetailed": [
-      "levelMiddle"
-    ],
-    "minimumEducationStatus": "enrolledWithBaseYear",
-    "modifiedTimestamp": 1796652506916,
-    "partialTakeoverPossible": false,
-    "pausedReason": null,
-    "pausedTimestamp": null,
-    "pensum": 17,
-    "publishTimestamp": 1796652506916,
-    "role": "currative",
-    "school": {
-      "logo": null,
-      "email": "schulleitungchst@psa.ch",
-      "address": {
-        "city": "Affoltern am Albis",
-        "canton": "zurich",
-        "street": "Butzenstrasse",
-        "country": "CH",
-        "zipCode": 8910,
-        "streetNr": "2",
-        "coordinates": {
-          "lat": 47.2791647,
-          "lng": 8.4569835
-        }
-      },
-      "culture": "de-CH",
-      "website": "www.psa.ch",
-      "lastName": "Schmid ",
-      "schoolId": "HbkOfHY0WORNl4xlhrylkiIekZk2",
-      "firstName": "Kay ",
-      "schoolName": "Chilefeld-Stigeli ",
-      "phoneNumber": "077 254 75 32",
-      "organisationId": "pWOzxUaEkqT0y3LGJxVh",
-      "directionInformation": ""
-    },
-    "schoolClass": {
-      "numberOfStudents": 0,
-      "additionalInformation": "Es geht um die Unterstützung in zwei 5. und drei 6. Klassen, IF und ein ISR-Kind.\\nDie Klassenlehrpersonen werden vor Ort Anweisungen geben, was getan werden kann/soll.\\nIntegrative Unterstützung ist eine Möglichkeit.\\nBei Interesse werden die Mailadressen und Telefonnummern der KLP angegeben, um direkt mit diesen Kontakt aufzunehmen.\\n\\nDi und Mi Start um 07.20 Uhr, siehe Stundenplan."
-    },
-    "startAsOfNow": false,
-    "startTimestamp": 1796688000000,
-    "subjects": [
-      "if",
-      "issIsr"
-    ],
-    "teachingLanguages": [
-      "de-CH"
-    ],
-    "timeTableRef": "vacancies/01M98DB7S4MKAH92ZM6Q4EEWFG/timeTables/068548cd-04c3-4452-a157-614fc79d882d.pdf",
-    "vacancyType": "short",
-    "workingBlocks": [
-      "tuesdayMorning",
-      "wednesdayMorning",
-      "thursdayMorning",
-      "tuesdayAfternoon",
-      "thursdayAfternoon"
-    ],
-    "numberOfOpenApplications": 0
   },
   {
     "id": "01M98C6N240EMV9ZSMG1WBH5MH",
@@ -831,162 +1147,6 @@
     "numberOfOpenApplications": 0
   },
   {
-    "id": "01M98AYEAWBVS73QKTW6HZ62FH",
-    "type": "vacancy",
-    "additionalInformation": "Stellvertretung auch nur Teil der Gesamtdauer möglich.",
-    "affectedTeacherIds": [],
-    "closedOrigin": null,
-    "closedTimestamp": null,
-    "closedReason": null,
-    "closedReasonDetail": null,
-    "createdTimestamp": 1796649990492,
-    "curriculum": "lehrplan21",
-    "endTimestamp": 1802390400000,
-    "grades": [
-      "fifthClass",
-      "sixthClass"
-    ],
-    "levelsDetailed": [
-      "levelMiddle"
-    ],
-    "minimumEducationStatus": "enrolledWithBaseYear",
-    "modifiedTimestamp": 1796649990492,
-    "partialTakeoverPossible": true,
-    "pausedReason": null,
-    "pausedTimestamp": null,
-    "pensum": 19,
-    "publishTimestamp": 1796649990492,
-    "role": "class",
-    "school": {
-      "logo": null,
-      "email": "angelina.dinunzio@schulen.zuerich.ch",
-      "address": {
-        "city": "Zürich",
-        "canton": "zurich",
-        "street": "Limmatstrasse",
-        "country": "CH",
-        "zipCode": 8005,
-        "streetNr": "176",
-        "coordinates": {
-          "lat": 47.38620539999999,
-          "lng": 8.5301241
-        }
-      },
-      "culture": "de-CH",
-      "website": "https://www.stadt-zuerich.ch/schulen/de/kornhaus.html",
-      "lastName": "Di Nunzio",
-      "schoolId": "qvbjZ7e8QqYLmIG59l1Q6zBcvRY2",
-      "firstName": "Angelina",
-      "schoolName": "Schule Kornhaus",
-      "phoneNumber": "044 413 33 02",
-      "organisationId": "ds5fbg4Ys9Ebbj7Xl4Mx",
-      "directionInformation": ""
-    },
-    "schoolClass": {
-      "numberOfStudents": 19,
-      "additionalInformation": ""
-    },
-    "startAsOfNow": false,
-    "startTimestamp": 1799020800000,
-    "subjects": [
-      "german",
-      "natureHumanSociety",
-      "mathematics",
-      "religionsCulturesEthics",
-      "sports",
-      "germanAsSecondLanguage"
-    ],
-    "teachingLanguages": [
-      "de-CH"
-    ],
-    "timeTableRef": null,
-    "vacancyType": "long",
-    "workingBlocks": [
-      "tuesdayMorning",
-      "thursdayMorning",
-      "fridayMorning",
-      "tuesdayAfternoon",
-      "thursdayAfternoon",
-      "fridayAfternoon"
-    ],
-    "numberOfOpenApplications": 0
-  },
-  {
-    "id": "01M988FQV7XK20SFGFDMEHFF23",
-    "type": "vacancy",
-    "additionalInformation": "",
-    "affectedTeacherIds": [],
-    "closedOrigin": null,
-    "closedTimestamp": null,
-    "closedReason": null,
-    "closedReasonDetail": null,
-    "createdTimestamp": 1796647411559,
-    "curriculum": "lehrplan21",
-    "endTimestamp": 1800921600000,
-    "grades": [
-      "firstClass"
-    ],
-    "levelsDetailed": [
-      "levelLower"
-    ],
-    "minimumEducationStatus": "enrolled",
-    "modifiedTimestamp": 1796647411559,
-    "partialTakeoverPossible": false,
-    "pausedReason": null,
-    "pausedTimestamp": null,
-    "pensum": 6,
-    "publishTimestamp": 1796647411559,
-    "role": "class",
-    "school": {
-      "logo": null,
-      "email": "sonja.hug@schulen.zuerich.ch",
-      "address": {
-        "city": "Zürich",
-        "canton": "zurich",
-        "street": "Herzogenmühlestrasse",
-        "country": "CH",
-        "zipCode": 8051,
-        "streetNr": "53",
-        "coordinates": {
-          "lat": 47.40743519999999,
-          "lng": 8.572119899999999
-        }
-      },
-      "culture": "de-CH",
-      "website": "www.stadt-zuerich.ch/schulen/de/auhof.html",
-      "lastName": "Hug",
-      "schoolId": "aLYZxPVCrbNaWfvdhUV4DI7nzly2",
-      "firstName": "Sonja",
-      "schoolName": "Auhof",
-      "phoneNumber": "044 413 00 05",
-      "organisationId": "wVsvGCbCsa0o8u7GA0bb",
-      "directionInformation": ""
-    },
-    "schoolClass": {
-      "numberOfStudents": 20,
-      "additionalInformation": "Das Vik ist für folgende Tage: 12.01./19.01./26.01.2026\\n6 WL + 30 min HA "
-    },
-    "startAsOfNow": false,
-    "startTimestamp": 1799712000000,
-    "subjects": [
-      "natureHumanSociety",
-      "german",
-      "music",
-      "mathematics",
-      "swimming"
-    ],
-    "teachingLanguages": [
-      "de-CH"
-    ],
-    "timeTableRef": null,
-    "vacancyType": "long",
-    "workingBlocks": [
-      "tuesdayMorning",
-      "tuesdayAfternoon"
-    ],
-    "numberOfOpenApplications": 4
-  },
-  {
     "id": "01M97QA4C9PFEYHJDGCQ7N8K1Y",
     "type": "vacancy",
     "additionalInformation": "Es ist eine Festanstellung möglich. ",
@@ -1053,225 +1213,6 @@
     "vacancyType": "long",
     "workingBlocks": [
       "thursdayAfternoon"
-    ],
-    "numberOfOpenApplications": 0
-  },
-  {
-    "id": "01M97D6Y414JABYN4SDRBJNT69",
-    "type": "vacancy",
-    "additionalInformation": "Die TTG Stellvertretungsstelle umfasst 20 WL jeweils in Halbklassen, es darf auch ein Teil des Pensums übernommen werden, jedoch müssten dies immer die gleichen Tage sein.",
-    "affectedTeacherIds": [],
-    "closedOrigin": null,
-    "closedTimestamp": null,
-    "closedReason": null,
-    "closedReasonDetail": null,
-    "createdTimestamp": 1796618811521,
-    "curriculum": "lehrplan21",
-    "endTimestamp": 1815696000000,
-    "grades": [
-      "firstClass",
-      "secondClass",
-      "thirdClass",
-      "forthClass"
-    ],
-    "levelsDetailed": [
-      "levelLower",
-      "levelMiddle"
-    ],
-    "minimumEducationStatus": "enrolled",
-    "modifiedTimestamp": 1796618811521,
-    "partialTakeoverPossible": true,
-    "pausedReason": null,
-    "pausedTimestamp": null,
-    "pensum": 4,
-    "publishTimestamp": 1796618811521,
-    "role": "subject",
-    "school": {
-      "logo": null,
-      "email": "sonja.hug@schulen.zuerich.ch",
-      "address": {
-        "city": "Zürich",
-        "canton": "zurich",
-        "street": "Herzogenmühlestrasse",
-        "country": "CH",
-        "zipCode": 8051,
-        "streetNr": "53",
-        "coordinates": {
-          "lat": 47.40743519999999,
-          "lng": 8.572119899999999
-        }
-      },
-      "culture": "de-CH",
-      "website": "www.stadt-zuerich.ch/schulen/de/auhof.html",
-      "lastName": "Hug",
-      "schoolId": "aLYZxPVCrbNaWfvdhUV4DI7nzly2",
-      "firstName": "Sonja",
-      "schoolName": "Auhof",
-      "phoneNumber": "044 413 00 05",
-      "organisationId": "wVsvGCbCsa0o8u7GA0bb",
-      "directionInformation": ""
-    },
-    "schoolClass": {
-      "numberOfStudents": 10,
-      "additionalInformation": ""
-    },
-    "startAsOfNow": false,
-    "startTimestamp": 1809907200000,
-    "subjects": [
-      "textileAndTechnicalDesign"
-    ],
-    "teachingLanguages": [
-      "de-CH"
-    ],
-    "timeTableRef": null,
-    "vacancyType": "long",
-    "workingBlocks": [
-      "fridayMorning"
-    ],
-    "numberOfOpenApplications": 0
-  },
-  {
-    "id": "01M966NDYSRJEV9BFJPS60A4V1",
-    "type": "vacancy",
-    "additionalInformation": "Lektionen vorbereitet. \\n\\n1. Lektionen auch SHP da; 3. u. 4. mit Unterstützung Schulassistenz\\n\\nVikariat auch nur am Vormittag möglich\\n\\nTel. erreichbar unter 079 642 45 71",
-    "affectedTeacherIds": [],
-    "closedOrigin": null,
-    "closedTimestamp": null,
-    "closedReason": null,
-    "closedReasonDetail": null,
-    "createdTimestamp": 1796578392025,
-    "curriculum": "lehrplan21",
-    "endTimestamp": 1796601600000,
-    "grades": [
-      "sixthClass"
-    ],
-    "levelsDetailed": [
-      "levelMiddle"
-    ],
-    "minimumEducationStatus": "enrolledWithBaseYear",
-    "modifiedTimestamp": 1796578392025,
-    "partialTakeoverPossible": false,
-    "pausedReason": null,
-    "pausedTimestamp": null,
-    "pensum": 4,
-    "publishTimestamp": 1796578392025,
-    "role": "class",
-    "school": {
-      "logo": null,
-      "email": "franziska.burgener@schulleitungzell.ch",
-      "address": {
-        "city": "Kollbrunn",
-        "canton": "zurich",
-        "street": "Dorfstrasse",
-        "country": "CH",
-        "zipCode": 8483,
-        "streetNr": "4",
-        "coordinates": {
-          "lat": 47.457068899999996,
-          "lng": 8.77347
-        }
-      },
-      "culture": "de-CH",
-      "website": "www.schule-kollbrunn.ch",
-      "lastName": "Burgener",
-      "schoolId": "ZGbDa1ONN9fLLrdYFDU0GkLESap1",
-      "firstName": "Franziska",
-      "schoolName": "Primarschule Kollbrunn",
-      "phoneNumber": "0796424571",
-      "organisationId": "01M59Q7M132TJCZM9TDAQ1KSKZ",
-      "directionInformation": "Die Schulanlage Kollbrunn liegt gleich beim Bahnhof; bei Anreise mit Auto Parkplätze vorhanden."
-    },
-    "schoolClass": {
-      "numberOfStudents": 25,
-      "additionalInformation": "Tolle Klasse, arbeitet sehr konzentriert, fleissig. \\n."
-    },
-    "startAsOfNow": false,
-    "startTimestamp": 1796601600000,
-    "subjects": [
-      "german",
-      "mathematics",
-      "natureHumanSociety"
-    ],
-    "teachingLanguages": [
-      "de-CH"
-    ],
-    "timeTableRef": "vacancies/01M966NDYSRJEV9BFJPS60A4V1/timeTables/277f0eeb-d49f-4966-a179-3997ad59a9d2.jpeg",
-    "vacancyType": "short",
-    "workingBlocks": [
-      "mondayMorning"
-    ],
-    "numberOfOpenApplications": 0
-  },
-  {
-    "id": "01M95V9AJ8KT69DKC0AX2XTVD2",
-    "type": "vacancy",
-    "additionalInformation": "",
-    "affectedTeacherIds": [],
-    "closedOrigin": null,
-    "closedTimestamp": null,
-    "closedReason": null,
-    "closedReasonDetail": null,
-    "createdTimestamp": 1796566461000,
-    "curriculum": "lehrplan21",
-    "endTimestamp": 1796601600000,
-    "grades": [
-      "thirdClass",
-      "forthClass"
-    ],
-    "levelsDetailed": [
-      "levelLower",
-      "levelMiddle"
-    ],
-    "minimumEducationStatus": "enrolledWithBaseYear",
-    "modifiedTimestamp": 1796566461000,
-    "partialTakeoverPossible": false,
-    "pausedReason": null,
-    "pausedTimestamp": null,
-    "pensum": 6,
-    "publishTimestamp": 1796566461000,
-    "role": "subject",
-    "school": {
-      "logo": null,
-      "email": "sl.steiacher@schulen-wb.ch",
-      "address": {
-        "city": "Brüttisellen",
-        "canton": "zurich",
-        "street": "Schulhausstrasse",
-        "country": "CH",
-        "zipCode": 8306,
-        "streetNr": "7",
-        "coordinates": {
-          "lat": 47.4242065,
-          "lng": 8.6340612
-        }
-      },
-      "culture": "de-CH",
-      "website": "www.schulen-wb.ch",
-      "lastName": "Steiacher",
-      "schoolId": "v6sobOSQz0PMHtMR5OZRpVvoGOp1",
-      "firstName": "Schulleitung ",
-      "schoolName": "Steiacher",
-      "phoneNumber": "0432557607",
-      "organisationId": "IVnNNtIYfdLUaRQDSNzj",
-      "directionInformation": "Bus 787/765 ab Bahnhof Dietlikon bis Brüttisellen, obere Wangenstrasse"
-    },
-    "schoolClass": {
-      "numberOfStudents": 0,
-      "additionalInformation": null
-    },
-    "startAsOfNow": false,
-    "startTimestamp": 1796601600000,
-    "subjects": [
-      "textileAndTechnicalDesign"
-    ],
-    "teachingLanguages": [
-      "de-CH"
-    ],
-    "timeTableRef": null,
-    "vacancyType": "short",
-    "workingBlocks": [
-      "mondayMorning",
-      "mondayAfternoon"
     ],
     "numberOfOpenApplications": 0
   },
@@ -1500,5 +1441,77 @@
       "thursdayAfternoon"
     ],
     "numberOfOpenApplications": 2
+  },
+  {
+    "id": "01M90JHGYAYWA7D2BJ58SANDWF",
+    "type": "vacancy",
+    "additionalInformation": "Die Stellvertretung findet an drei verschiedenen 5. oder 6. Klassen statt. Es werden an jeder Klasse 2 Lektionen Französisch unterrichtet. Evtl. würde das Vikariat auch nach den Sportferien weitergehen.",
+    "affectedTeacherIds": [],
+    "closedOrigin": null,
+    "closedTimestamp": null,
+    "closedReason": null,
+    "closedReasonDetail": null,
+    "createdTimestamp": 1796389520330,
+    "curriculum": "lehrplan21",
+    "endTimestamp": 1802304000000,
+    "grades": [
+      "fifthClass",
+      "sixthClass"
+    ],
+    "levelsDetailed": [
+      "levelMiddle"
+    ],
+    "minimumEducationStatus": "enrolledWithBaseYear",
+    "modifiedTimestamp": 1796389520330,
+    "partialTakeoverPossible": false,
+    "pausedReason": null,
+    "pausedTimestamp": null,
+    "pensum": 6,
+    "publishTimestamp": 1796389520330,
+    "role": "subject",
+    "school": {
+      "logo": null,
+      "email": "chantal.waefler@buelach.ch",
+      "address": {
+        "city": "Bülach",
+        "canton": "zurich",
+        "street": "Unterweg",
+        "country": "CH",
+        "zipCode": 8180,
+        "streetNr": "51",
+        "coordinates": {
+          "lat": 47.5266387,
+          "lng": 8.5433037
+        }
+      },
+      "culture": "de-CH",
+      "website": "https://www.schule-buelach.ch/",
+      "lastName": "Wäfler",
+      "schoolId": "01M2MYDAC0EGRCMZ0BZECJ7J1M",
+      "firstName": "Chantal",
+      "schoolName": "Schulhaus Hohfuri",
+      "phoneNumber": "+41 44 863 16 09",
+      "organisationId": "NN7c2yUeUdP8Qdmj5ZLl",
+      "directionInformation": ""
+    },
+    "schoolClass": {
+      "numberOfStudents": 20,
+      "additionalInformation": null
+    },
+    "startAsOfNow": false,
+    "startTimestamp": 1799280000000,
+    "subjects": [
+      "french"
+    ],
+    "teachingLanguages": [
+      "de-CH"
+    ],
+    "timeTableRef": null,
+    "vacancyType": "long",
+    "workingBlocks": [
+      "thursdayMorning",
+      "thursdayAfternoon"
+    ],
+    "numberOfOpenApplications": 1
   }
 ]
