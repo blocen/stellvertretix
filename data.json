@@ -1,5 +1,155 @@
 [
   {
+    "id": "01MA40D9CVEXP794EGW0HEJPBM",
+    "type": "vacancy",
+    "additionalInformation": "",
+    "affectedTeacherIds": [],
+    "closedOrigin": null,
+    "closedTimestamp": null,
+    "closedReason": null,
+    "closedReasonDetail": null,
+    "createdTimestamp": 1797578466715,
+    "curriculum": "lehrplan21",
+    "endTimestamp": 1802390400000,
+    "grades": [
+      "sixthClass"
+    ],
+    "levelsDetailed": [
+      "levelMiddle"
+    ],
+    "minimumEducationStatus": "enrolledWithBaseYear",
+    "modifiedTimestamp": 1797578466715,
+    "partialTakeoverPossible": true,
+    "pausedReason": null,
+    "pausedTimestamp": null,
+    "pensum": 4,
+    "publishTimestamp": 1797578466715,
+    "role": "subject",
+    "school": {
+      "logo": null,
+      "email": "hasan.balci@buelach.ch",
+      "address": {
+        "city": "Bülach",
+        "canton": "zurich",
+        "street": "Schulhausstrasse",
+        "country": "Schweiz",
+        "zipCode": 8180,
+        "streetNr": "1",
+        "coordinates": {
+          "lat": 47.5183989,
+          "lng": 8.5371962
+        }
+      },
+      "culture": "de-CH",
+      "website": "https://www.schule-buelach.ch/schulen/schule-lindenhof/",
+      "lastName": "Balci",
+      "schoolId": "F6MUTSYJpVTN3vMYEB7qdWd2iSi2",
+      "firstName": "Hasan",
+      "schoolName": "Schule Lindenhof",
+      "phoneNumber": "078 311 17 17",
+      "organisationId": "NN7c2yUeUdP8Qdmj5ZLl",
+      "directionInformation": ""
+    },
+    "schoolClass": {
+      "numberOfStudents": 0,
+      "additionalInformation": null
+    },
+    "startAsOfNow": false,
+    "startTimestamp": 1799020800000,
+    "subjects": [
+      "english",
+      "germanAsSecondLanguage"
+    ],
+    "teachingLanguages": [
+      "de-CH"
+    ],
+    "timeTableRef": null,
+    "vacancyType": "long",
+    "workingBlocks": [
+      "mondayMorning",
+      "mondayAfternoon"
+    ],
+    "numberOfOpenApplications": 1
+  },
+  {
+    "id": "01MA3R94ET6WYGCR0PKSC56DD9",
+    "type": "vacancy",
+    "additionalInformation": "Am Dienstagmorgen unterstützt zusätzlich die SHP die Klasse. Am Nachmittag findet Team-Teaching statt, Sie unterrichten also nicht allein. Auch am Donnerstagnachmittag werden Sie von einer SHP begleitet. Beim Schwimmen sind Sie nur als Begleitperson dabei. Den Schwimmunterricht selbst müssen Sie nicht erteilen. So sind Sie in vielen Lektionen gut eingebettet und haben jederzeit Ansprechpersonen an Ihrer Seite.",
+    "affectedTeacherIds": [],
+    "closedOrigin": null,
+    "closedTimestamp": null,
+    "closedReason": null,
+    "closedReasonDetail": null,
+    "createdTimestamp": 1797569941978,
+    "curriculum": "lehrplan21",
+    "endTimestamp": 1801180800000,
+    "grades": [
+      "firstClass"
+    ],
+    "levelsDetailed": [
+      "levelLower"
+    ],
+    "minimumEducationStatus": "enrolledWithBaseYear",
+    "modifiedTimestamp": 1797569941978,
+    "partialTakeoverPossible": false,
+    "pausedReason": null,
+    "pausedTimestamp": null,
+    "pensum": 18,
+    "publishTimestamp": 1797569941978,
+    "role": "class",
+    "school": {
+      "logo": null,
+      "email": "vonbueren@imwidmer.ch",
+      "address": {
+        "city": "Langnau am Albis",
+        "canton": "zurich",
+        "street": "Widmerstrasse",
+        "country": "CH",
+        "zipCode": 8135,
+        "streetNr": "6",
+        "coordinates": {
+          "lat": 47.2893895,
+          "lng": 8.540627299999999
+        }
+      },
+      "culture": "de-CH",
+      "website": "www.schulelangnau.ch/schuleinheit/3248",
+      "lastName": "von Bueren",
+      "schoolId": "01KX42MP3W79G5NP9Q4AB4W6HA",
+      "firstName": "Raphael",
+      "schoolName": "Schulhaus Im Widmer",
+      "phoneNumber": "+41762971131",
+      "organisationId": "01KX42MP3RVQVKSQ2SSHHX8VEM",
+      "directionInformation": ""
+    },
+    "schoolClass": {
+      "numberOfStudents": 22,
+      "additionalInformation": "Eine liebe, angenehme Klasse und ein unterstützendes Team freuen sich auf Sie."
+    },
+    "startAsOfNow": false,
+    "startTimestamp": 1799020800000,
+    "subjects": [
+      "german",
+      "natureHumanSociety",
+      "music",
+      "religionsCulturesEthics"
+    ],
+    "teachingLanguages": [
+      "de-CH"
+    ],
+    "timeTableRef": "vacancies/01MA3R94ET6WYGCR0PKSC56DD9/timeTables/ab7d7984-370f-4a2d-aff9-c1ea429ba8ea.png",
+    "vacancyType": "long",
+    "workingBlocks": [
+      "mondayMorning",
+      "tuesdayMorning",
+      "thursdayMorning",
+      "mondayAfternoon",
+      "tuesdayAfternoon",
+      "thursdayAfternoon"
+    ],
+    "numberOfOpenApplications": 0
+  },
+  {
     "id": "01MA2MWJ0P63HAYM1HAWXCQXF0",
     "type": "vacancy",
     "additionalInformation": "",
@@ -268,7 +418,7 @@
     ],
     "minimumEducationStatus": "enrolledWithBaseYear",
     "modifiedTimestamp": 1797511959284,
-    "partialTakeoverPossible": false,
+    "partialTakeoverPossible": true,
     "pausedReason": null,
     "pausedTimestamp": null,
     "pensum": 16,
@@ -351,7 +501,7 @@
     ],
     "minimumEducationStatus": "enrolledWithBaseYear",
     "modifiedTimestamp": 1797511888645,
-    "partialTakeoverPossible": false,
+    "partialTakeoverPossible": true,
     "pausedReason": null,
     "pausedTimestamp": null,
     "pensum": 12,
@@ -955,78 +1105,6 @@
     "numberOfOpenApplications": 1
   },
   {
-    "id": "01M9ZKR2B71YBHQ7DAY854JV26",
-    "type": "vacancy",
-    "additionalInformation": "Schulleitung welche die Klasse geführt hat ist auch vor Ort.\\n\\nAm Morgen muss noch eine Matheprüfung geschrieben werden.",
-    "affectedTeacherIds": [],
-    "closedOrigin": null,
-    "closedTimestamp": null,
-    "closedReason": null,
-    "closedReasonDetail": null,
-    "createdTimestamp": 1797430970727,
-    "curriculum": "lehrplan21",
-    "endTimestamp": 1797465600000,
-    "grades": [
-      "sixthClass"
-    ],
-    "levelsDetailed": [
-      "levelMiddle"
-    ],
-    "minimumEducationStatus": "enrolledWithBaseYear",
-    "modifiedTimestamp": 1797430970727,
-    "partialTakeoverPossible": false,
-    "pausedReason": null,
-    "pausedTimestamp": null,
-    "pensum": 6,
-    "publishTimestamp": 1797430970727,
-    "role": "class",
-    "school": {
-      "logo": null,
-      "email": "ayelet.ashkenazi@dietikon.ch",
-      "address": {
-        "city": "Dietikon",
-        "canton": "zurich",
-        "street": "Schöneggstrasse",
-        "country": "Schweiz",
-        "zipCode": 8953,
-        "streetNr": "70",
-        "coordinates": {
-          "lat": 47.3987116,
-          "lng": 8.408462799999999
-        }
-      },
-      "culture": "de-CH",
-      "website": "www.schule-dietikon.ch",
-      "lastName": "Ashkenazi",
-      "schoolId": "xuOdlRcqsyb82VZA8TrwIIQiWlj1",
-      "firstName": "Ayelet",
-      "schoolName": "Schulhaus Wolfsmatt",
-      "phoneNumber": "0447423262",
-      "organisationId": "R06fSyLP0sWaAz8f7d0k",
-      "directionInformation": ""
-    },
-    "schoolClass": {
-      "numberOfStudents": 16,
-      "additionalInformation": ""
-    },
-    "startAsOfNow": false,
-    "startTimestamp": 1797465600000,
-    "subjects": [
-      "german",
-      "mathematics"
-    ],
-    "teachingLanguages": [
-      "de-CH"
-    ],
-    "timeTableRef": null,
-    "vacancyType": "short",
-    "workingBlocks": [
-      "thursdayMorning",
-      "thursdayAfternoon"
-    ],
-    "numberOfOpenApplications": 3
-  },
-  {
     "id": "01M9ZG55BY6P8Z20KT1KRX24DE",
     "type": "vacancy",
     "additionalInformation": "Vikariat vom 04.01.2027 bis 12.02.2027 an der 3. Klasse A - 27 WL, ganzes Pensum TF (türkis) plus 4 x 0,5ILZ. Gerne würden wir die Vertretung einer Lehrperson übergeben, falls dies nicht möglich ist, kämen auch zwei Lehrpersonen in Frage, welche sich das Pensum aufteilen. Bei Interesse gerne melden. ",
@@ -1513,86 +1591,6 @@
       "thursdayAfternoon",
       "fridayAfternoon"
     ],
-    "numberOfOpenApplications": 1
-  },
-  {
-    "id": "01M9XBA6FG37ZVDFPVXWMXJNN3",
-    "type": "vacancy",
-    "additionalInformation": "3. KL:\\nDonnerstagnachmittag: BG in Halbklasse\\nFreitagmorgen: M/D in Halbklasse 2x\\nFreitagnachmittag: RKE / Sport Ganzklasse\\n\\n2.KL:\\nMontagvormittag ab 10 Uhr: TT (Teamteaching), Schwimmen\\nMontagnachmittag: RKE/Musik\\n\\nTagesschule\\n ",
-    "affectedTeacherIds": [],
-    "closedOrigin": null,
-    "closedTimestamp": null,
-    "closedReason": null,
-    "closedReasonDetail": null,
-    "createdTimestamp": 1797355018736,
-    "curriculum": "lehrplan21",
-    "endTimestamp": 1808438400000,
-    "grades": [
-      "secondClass",
-      "thirdClass"
-    ],
-    "levelsDetailed": [
-      "levelLower"
-    ],
-    "minimumEducationStatus": "enrolledWithBaseYear",
-    "modifiedTimestamp": 1797355018736,
-    "partialTakeoverPossible": false,
-    "pausedReason": null,
-    "pausedTimestamp": null,
-    "pensum": 12,
-    "publishTimestamp": 1797355018736,
-    "role": "class",
-    "school": {
-      "logo": null,
-      "email": "sekretariat.schulesihlfeld@schulen.zuerich.ch",
-      "address": {
-        "city": "Zürich",
-        "canton": "zurich",
-        "street": "Sihlfeldstrasse ",
-        "country": "CH",
-        "zipCode": 8004,
-        "streetNr": "165",
-        "coordinates": {
-          "lat": 47.3808746,
-          "lng": 8.5149523
-        }
-      },
-      "culture": "de-CH",
-      "website": "www.stadt-zuerich.ch/schulen/de/sihlfeld.html",
-      "lastName": "Meier",
-      "schoolId": "VOFaCE7m7VQMvosxIMCXbtDYKgg1",
-      "firstName": "Carlo",
-      "schoolName": "Sihlfeld",
-      "phoneNumber": "0444132899",
-      "organisationId": "01K8XA8GCA8XD09RPYZRZF985G",
-      "directionInformation": ""
-    },
-    "schoolClass": {
-      "numberOfStudents": 21,
-      "additionalInformation": "Die Lektionen wären an zwei Klassen.\\nFestanstellung möglich"
-    },
-    "startAsOfNow": false,
-    "startTimestamp": 1799020800000,
-    "subjects": [
-      "fineArts",
-      "swimming",
-      "sports",
-      "mathematics",
-      "german",
-      "religionsCulturesEthics"
-    ],
-    "teachingLanguages": [
-      "de-CH"
-    ],
-    "timeTableRef": null,
-    "vacancyType": "long",
-    "workingBlocks": [
-      "mondayMorning",
-      "fridayMorning",
-      "mondayAfternoon",
-      "thursdayAfternoon",
-      "fridayAfternoon"
-    ],
-    "numberOfOpenApplications": 0
+    "numberOfOpenApplications": 2
   }
 ]
