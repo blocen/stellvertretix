@@ -1,5 +1,168 @@
 [
   {
+    "id": "01MAHMA6Z3Q5PF2RTXK9D8Q0H4",
+    "type": "vacancy",
+    "additionalInformation": "Es gibt mittelfristig die Option das Pensum auf Vollzeit zu erhöhen mit Unterricht am Mittwoch und Freitag sowie die Möglichkeit die Anstellung in eine Festanstellung zu wechseln.\\n\\nBitte melde dich bei Interesse oder Fragen bei Franziska Schmid (SL) via schulleitungeselriet@schule-ilef.ch oder via 077 473 96 82. Wir freuen uns auf dich!",
+    "affectedTeacherIds": [],
+    "closedOrigin": null,
+    "closedTimestamp": null,
+    "closedReason": null,
+    "closedReasonDetail": null,
+    "createdTimestamp": 1798035545059,
+    "curriculum": "lehrplan21",
+    "endTimestamp": 1815696000000,
+    "grades": [
+      "sixthClass"
+    ],
+    "levelsDetailed": [
+      "levelMiddle"
+    ],
+    "minimumEducationStatus": "enrolledWithBaseYear",
+    "modifiedTimestamp": 1798035545059,
+    "partialTakeoverPossible": true,
+    "pausedReason": null,
+    "pausedTimestamp": null,
+    "pensum": 21,
+    "publishTimestamp": 1798035545059,
+    "role": "class",
+    "school": {
+      "logo": null,
+      "email": "schulleitungeselriet@schule-ilef.ch",
+      "address": {
+        "city": "Effretikon",
+        "canton": "zurich",
+        "street": "Sportplatzstrasse",
+        "country": "Schweiz",
+        "zipCode": 8307,
+        "streetNr": "7",
+        "coordinates": {
+          "lat": 47.4233745,
+          "lng": 8.7006711
+        }
+      },
+      "culture": "de-CH",
+      "website": "www.schule-ilef.ch",
+      "lastName": "Städeli",
+      "schoolId": "2zlIjXPW7HVoYObJsmkrI4TsIX33",
+      "firstName": "Seraina",
+      "schoolName": "Schule Eselriet",
+      "phoneNumber": "079 732 68 57",
+      "organisationId": "aFYUMrhRFPlSgDs7X3hQ",
+      "directionInformation": "Das Schulhaus ist gut mit dem ÖV erreichbar. Auch stehen Gratisparkplätze zur Verfügung."
+    },
+    "schoolClass": {
+      "numberOfStudents": 21,
+      "additionalInformation": "6. Primarklasse"
+    },
+    "startAsOfNow": false,
+    "startTimestamp": 1799020800000,
+    "subjects": [
+      "german",
+      "english",
+      "french",
+      "mathematics",
+      "natureHumanSociety",
+      "religionsCulturesEthics",
+      "fineArts",
+      "music",
+      "sports"
+    ],
+    "teachingLanguages": [
+      "de-CH"
+    ],
+    "timeTableRef": null,
+    "vacancyType": "long",
+    "workingBlocks": [
+      "mondayMorning",
+      "tuesdayMorning",
+      "thursdayMorning",
+      "mondayAfternoon",
+      "tuesdayAfternoon",
+      "thursdayAfternoon"
+    ],
+    "numberOfOpenApplications": 0
+  },
+  {
+    "id": "01MAH08V5T67837K8C95J6MEKC",
+    "type": "vacancy",
+    "additionalInformation": "Stellvertretung ab sofort gesucht. Gewünscht wäre ein möglichst langes Vikariat für die Klasse, aber wir sind offen, wenn auch nur ein paar Wochen übernommen werden könnten.\\nEs besteht die Möglichkeit das Vikariat auch in eine Festanstellung umzuwandeln. ",
+    "affectedTeacherIds": [],
+    "closedOrigin": null,
+    "closedTimestamp": null,
+    "closedReason": null,
+    "closedReasonDetail": null,
+    "createdTimestamp": 1798014528698,
+    "curriculum": "lehrplan21",
+    "endTimestamp": 1803600000000,
+    "grades": [
+      "firstClass",
+      "secondClass"
+    ],
+    "levelsDetailed": [
+      "levelLower"
+    ],
+    "minimumEducationStatus": "enrolledWithBaseYear",
+    "modifiedTimestamp": 1798014528698,
+    "partialTakeoverPossible": true,
+    "pausedReason": null,
+    "pausedTimestamp": null,
+    "pensum": 22,
+    "publishTimestamp": 1798014528698,
+    "role": "class",
+    "school": {
+      "logo": null,
+      "email": "schulleitung@primarschule-bachs.ch",
+      "address": {
+        "city": "Bachs",
+        "canton": "zurich",
+        "street": "Dofrstrasse ",
+        "country": "Schweiz",
+        "zipCode": 8164,
+        "streetNr": "21",
+        "coordinates": {
+          "lat": 47.52370089999999,
+          "lng": 8.4408251
+        }
+      },
+      "culture": "de-CH",
+      "website": "primarschule-bachs.ch",
+      "lastName": "Gubelmann",
+      "schoolId": "8MMd0GaGBthVRg0ymjmRRq6Ztp22",
+      "firstName": "Philipp",
+      "schoolName": "Primarschule Bachs",
+      "phoneNumber": "043 433 20 79",
+      "organisationId": "USNyATf90qcCEKtT4ggh",
+      "directionInformation": "PW, ÖVs"
+    },
+    "schoolClass": {
+      "numberOfStudents": 11,
+      "additionalInformation": "kleine und familiäre Schule im ländlichen Rahmen mit einem konstanten Team\\nseit Jahren kleine Klassen aufgrund der kleinen Gemeinde\\nAuch aus Zürich gut mit den ÖVs erreichbar"
+    },
+    "startAsOfNow": false,
+    "startTimestamp": 1799020800000,
+    "subjects": [
+      "german",
+      "sports",
+      "mathematics",
+      "natureHumanSociety",
+      "fineArts"
+    ],
+    "teachingLanguages": [
+      "de-CH"
+    ],
+    "timeTableRef": null,
+    "vacancyType": "long",
+    "workingBlocks": [
+      "mondayMorning",
+      "tuesdayMorning",
+      "wednesdayMorning",
+      "thursdayMorning",
+      "fridayMorning",
+      "mondayAfternoon"
+    ],
+    "numberOfOpenApplications": 1
+  },
+  {
     "id": "01MACHJP3AFYZ0Z34VG6TH4H8Q",
     "type": "vacancy",
     "additionalInformation": "Die Heilpädagogin arbeitet grösstenteils integrativ in den Klassen. Die Klassenteams arbeiten eng und gut zusammen. Die Klassen sind zusätzlich gut mit Schulassistenzstunden abgedeckt und laufen gut.\\nAm Donnerstag NM sind noch zwei WL Bildnerisches Gestalten in unserer 4./5. Klasse.\\n\\nDie SHP steht vorgängig für Absprachen zur Verfügung.",
@@ -230,7 +393,7 @@
       "wednesdayMorning",
       "fridayMorning"
     ],
-    "numberOfOpenApplications": 2
+    "numberOfOpenApplications": 1
   },
   {
     "id": "01MA7HGP9EN44GSXS2W26YACHS",
@@ -463,7 +626,7 @@
       "mondayAfternoon",
       "tuesdayAfternoon"
     ],
-    "numberOfOpenApplications": 3
+    "numberOfOpenApplications": 4
   },
   {
     "id": "01MA4XD86H3CNAJEDRPY9SK0GF",
@@ -1104,7 +1267,7 @@
       "thursdayAfternoon",
       "fridayAfternoon"
     ],
-    "numberOfOpenApplications": 2
+    "numberOfOpenApplications": 3
   },
   {
     "id": "01MA1XJGYCSC5V22VB70BV6FP2",
@@ -1353,7 +1516,7 @@
       "fridayMorning",
       "fridayAfternoon"
     ],
-    "numberOfOpenApplications": 1
+    "numberOfOpenApplications": 2
   },
   {
     "id": "01M9ZGTVCNSYKZNV5HZKCM0GWT",
@@ -1433,167 +1596,5 @@
       "thursdayAfternoon"
     ],
     "numberOfOpenApplications": 0
-  },
-  {
-    "id": "01M9ZG55BY6P8Z20KT1KRX24DE",
-    "type": "vacancy",
-    "additionalInformation": "Vikariat vom 04.01.2027 bis 12.02.2027 an der 3. Klasse A - 27 WL, ganzes Pensum TF (türkis) plus 4 x 0,5ILZ. Das Vikariat kann auf zwei Personen aufgeteilt werden (Tage in gegenseitiger Absprache) oder auch wochenweise vergeben werden. aufgrund einer anfrage wöre es möglich, das vikariat von dienstag 12 1. bis donnetstag, 4 2. jeweils dienstag bis donnerstag zu übernehmen. Eine Einführung und Begleitung durch die Schulleitung ist gewährleistet.  Bei INteresse gerne melden",
-    "affectedTeacherIds": [],
-    "closedOrigin": null,
-    "closedTimestamp": null,
-    "closedReason": null,
-    "closedReasonDetail": null,
-    "createdTimestamp": 1797427205502,
-    "curriculum": "lehrplan21",
-    "endTimestamp": 1802390400000,
-    "grades": [
-      "thirdClass"
-    ],
-    "levelsDetailed": [
-      "levelLower"
-    ],
-    "minimumEducationStatus": "enrolledWithBaseYear",
-    "modifiedTimestamp": 1797427205502,
-    "partialTakeoverPossible": true,
-    "pausedReason": null,
-    "pausedTimestamp": null,
-    "pensum": 27,
-    "publishTimestamp": 1797427205502,
-    "role": "class",
-    "school": {
-      "logo": null,
-      "email": "annemarie.rueegg@schulen.zuerich.ch",
-      "address": {
-        "city": "Zürich",
-        "canton": "zurich",
-        "street": "Maneggstrasse ",
-        "country": "Schweiz",
-        "zipCode": 8041,
-        "streetNr": "51",
-        "coordinates": {
-          "lat": 47.34052639999999,
-          "lng": 8.5202493
-        }
-      },
-      "culture": "de-CH",
-      "website": "https://www.stadt-zuerich.ch/content/schulen/de/allmend.html",
-      "lastName": "Rüegg",
-      "schoolId": "uTpgTnYMEWNKkOAWc1oMUjum0Pn1",
-      "firstName": "Annemarie ",
-      "schoolName": "Schule Allmend",
-      "phoneNumber": "079 753 61 46",
-      "organisationId": "LeGHxqCB4JoJlvIDlNvQ",
-      "directionInformation": "Standorte siehe unter dem nachstehenden link: https://www.stadt-zuerich.ch/schulen/de/allmend/ueberuns/standorte.html"
-    },
-    "schoolClass": {
-      "numberOfStudents": 21,
-      "additionalInformation": null
-    },
-    "startAsOfNow": false,
-    "startTimestamp": 1799020800000,
-    "subjects": [
-      "german",
-      "mathematics",
-      "swimming",
-      "religionsCulturesEthics",
-      "music",
-      "english",
-      "natureHumanSociety",
-      "fineArts"
-    ],
-    "teachingLanguages": [
-      "de-CH"
-    ],
-    "timeTableRef": "vacancies/01M9ZG55BY6P8Z20KT1KRX24DE/timeTables/1d83cf8a-a89e-4184-9655-b0a465824f2b.pdf",
-    "vacancyType": "long",
-    "workingBlocks": [
-      "mondayMorning",
-      "tuesdayMorning",
-      "wednesdayMorning",
-      "thursdayMorning",
-      "fridayMorning",
-      "mondayAfternoon",
-      "tuesdayAfternoon",
-      "thursdayAfternoon"
-    ],
-    "numberOfOpenApplications": 1
-  },
-  {
-    "id": "01M9ZD4HXY2T1TT6TFQXB5NHRW",
-    "type": "vacancy",
-    "additionalInformation": "Schwimmunterricht am Freitag, alle zwei Wochen im Wechsel mit Sport, wird von einer Schwimmlehrerin durchgeführt. Als Lehrperson muss man die Klasse jedoch begleiten und unterstützt die Schwimmlehrerin im Hallenbad vom Beckenrand aus.",
-    "affectedTeacherIds": [],
-    "closedOrigin": null,
-    "closedTimestamp": null,
-    "closedReason": null,
-    "closedReasonDetail": null,
-    "createdTimestamp": 1797424039870,
-    "curriculum": "lehrplan21",
-    "endTimestamp": 1808438400000,
-    "grades": [
-      "secondClass",
-      "thirdClass"
-    ],
-    "levelsDetailed": [
-      "levelLower"
-    ],
-    "minimumEducationStatus": "enrolledWithBaseYear",
-    "modifiedTimestamp": 1797424039870,
-    "partialTakeoverPossible": false,
-    "pausedReason": null,
-    "pausedTimestamp": null,
-    "pensum": 12,
-    "publishTimestamp": 1797424039870,
-    "role": "class",
-    "school": {
-      "logo": null,
-      "email": "nico.meienberg@schuleschlieren.ch",
-      "address": {
-        "city": "Schlieren",
-        "canton": "zurich",
-        "street": "Schulstrasse",
-        "country": "Schweiz",
-        "zipCode": 8952,
-        "streetNr": "18",
-        "coordinates": {
-          "lat": 47.39673450000001,
-          "lng": 8.4525693
-        }
-      },
-      "culture": "de-CH",
-      "website": "schule.schlieren.ch/schulstrasse",
-      "lastName": "Meienberg",
-      "schoolId": "Sw1FUrXDs1h6Ff1Y9gKvZmou7io2",
-      "firstName": "Nico",
-      "schoolName": "Schule Schulstrasse",
-      "phoneNumber": "044 738 44 90",
-      "organisationId": "7xhOwB506KrlEDYO0jXr",
-      "directionInformation": ""
-    },
-    "schoolClass": {
-      "numberOfStudents": 22,
-      "additionalInformation": null
-    },
-    "startAsOfNow": false,
-    "startTimestamp": 1799280000000,
-    "subjects": [
-      "german",
-      "mathematics",
-      "natureHumanSociety",
-      "fineArts",
-      "sports"
-    ],
-    "teachingLanguages": [
-      "de-CH"
-    ],
-    "timeTableRef": "vacancies/01M9ZD4HXY2T1TT6TFQXB5NHRW/timeTables/80be57c3-895f-4229-b6ce-d0507d763304.pdf",
-    "vacancyType": "long",
-    "workingBlocks": [
-      "thursdayMorning",
-      "fridayMorning",
-      "thursdayAfternoon",
-      "fridayAfternoon"
-    ],
-    "numberOfOpenApplications": 1
   }
 ]
