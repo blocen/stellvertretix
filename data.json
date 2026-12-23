@@ -1,5 +1,78 @@
 [
   {
+    "id": "01MAHSSM7BVHK2F65GQ0M6PRBD",
+    "type": "vacancy",
+    "additionalInformation": "",
+    "affectedTeacherIds": [],
+    "closedOrigin": null,
+    "closedTimestamp": null,
+    "closedReason": null,
+    "closedReasonDetail": null,
+    "createdTimestamp": 1798041293035,
+    "curriculum": "lehrplan21",
+    "endTimestamp": 1799971200000,
+    "grades": [
+      "specialClass"
+    ],
+    "levelsDetailed": [
+      "levelMiddle"
+    ],
+    "minimumEducationStatus": "enrolledWithBaseYear",
+    "modifiedTimestamp": 1798041293035,
+    "partialTakeoverPossible": true,
+    "pausedReason": null,
+    "pausedTimestamp": null,
+    "pensum": 14,
+    "publishTimestamp": 1798041293035,
+    "role": "currative",
+    "school": {
+      "logo": null,
+      "email": "ndwysckgyy@privaterelay.appleid.com",
+      "address": {
+        "city": "Zürich",
+        "canton": "zurich",
+        "street": "Riedtlistrasse ",
+        "country": "CH",
+        "zipCode": 8006,
+        "streetNr": "41",
+        "coordinates": {
+          "lat": 47.388813999999996,
+          "lng": 8.542856
+        }
+      },
+      "culture": "de-CH",
+      "website": "https://www.stadt-zuerich.ch/schule/de/hps.html",
+      "lastName": "Stamm",
+      "schoolId": "01M90T9FBNKY43MYDEK6789K2M",
+      "firstName": "Anke",
+      "schoolName": "HPS Riedtli",
+      "phoneNumber": "0763751212",
+      "organisationId": "01M90T9FBGGGD3KYGS7NPF8PTG",
+      "directionInformation": ""
+    },
+    "schoolClass": {
+      "numberOfStudents": 6,
+      "additionalInformation": "Heilpädagogische Klasse Typ C"
+    },
+    "startAsOfNow": false,
+    "startTimestamp": 1799193600000,
+    "subjects": [
+      "separativeSpecialSchool"
+    ],
+    "teachingLanguages": [
+      "de-CH"
+    ],
+    "timeTableRef": null,
+    "vacancyType": "short",
+    "workingBlocks": [
+      "wednesdayMorning",
+      "thursdayMorning",
+      "fridayMorning",
+      "fridayAfternoon"
+    ],
+    "numberOfOpenApplications": 0
+  },
+  {
     "id": "01MAHMA6Z3Q5PF2RTXK9D8Q0H4",
     "type": "vacancy",
     "additionalInformation": "Es gibt mittelfristig die Option das Pensum auf Vollzeit zu erhöhen mit Unterricht am Mittwoch und Freitag sowie die Möglichkeit die Anstellung in eine Festanstellung zu wechseln.\\n\\nBitte melde dich bei Interesse oder Fragen bei Franziska Schmid (SL) via schulleitungeselriet@schule-ilef.ch oder via 077 473 96 82. Wir freuen uns auf dich!",
@@ -1517,84 +1590,5 @@
       "fridayAfternoon"
     ],
     "numberOfOpenApplications": 2
-  },
-  {
-    "id": "01M9ZGTVCNSYKZNV5HZKCM0GWT",
-    "type": "vacancy",
-    "additionalInformation": "Vikariat Mutterschaftsvertretung ab ca. Mitte März 2027 bis 30.09.2027, 27 WL IF/ISR-Förderung an der 2. Klasse A + B und 4. Klasse. Das Pensum kann auch auf 12WL und 15WL auf zwei Personen aufgeteilt oder monateweise vergeben werden. Ab 01.10.27 wären 15 WL als Feststelle zu besetzen, Vikar*innen erhalten den Vorzug. Wir freuen uns über Rückmeldungen von Interessierten",
-    "affectedTeacherIds": [],
-    "closedOrigin": null,
-    "closedTimestamp": null,
-    "closedReason": null,
-    "closedReasonDetail": null,
-    "createdTimestamp": 1797427916181,
-    "curriculum": "lehrplan21",
-    "endTimestamp": 1822262400000,
-    "grades": [
-      "secondClass",
-      "forthClass"
-    ],
-    "levelsDetailed": [
-      "levelLower",
-      "levelMiddle"
-    ],
-    "minimumEducationStatus": "enrolledWithBaseYear",
-    "modifiedTimestamp": 1797427916181,
-    "partialTakeoverPossible": false,
-    "pausedReason": null,
-    "pausedTimestamp": null,
-    "pensum": 27,
-    "publishTimestamp": 1797427916181,
-    "role": "subject",
-    "school": {
-      "logo": null,
-      "email": "annemarie.rueegg@schulen.zuerich.ch",
-      "address": {
-        "city": "Zürich",
-        "canton": "zurich",
-        "street": "Maneggstrasse ",
-        "country": "Schweiz",
-        "zipCode": 8041,
-        "streetNr": "51",
-        "coordinates": {
-          "lat": 47.34052639999999,
-          "lng": 8.5202493
-        }
-      },
-      "culture": "de-CH",
-      "website": "https://www.stadt-zuerich.ch/content/schulen/de/allmend.html",
-      "lastName": "Rüegg",
-      "schoolId": "uTpgTnYMEWNKkOAWc1oMUjum0Pn1",
-      "firstName": "Annemarie ",
-      "schoolName": "Schule Allmend",
-      "phoneNumber": "079 753 61 46",
-      "organisationId": "LeGHxqCB4JoJlvIDlNvQ",
-      "directionInformation": "Standorte siehe unter dem nachstehenden link: https://www.stadt-zuerich.ch/schulen/de/allmend/ueberuns/standorte.html"
-    },
-    "schoolClass": {
-      "numberOfStudents": 10,
-      "additionalInformation": null
-    },
-    "startAsOfNow": false,
-    "startTimestamp": 1803859200000,
-    "subjects": [
-      "otherSubject"
-    ],
-    "teachingLanguages": [
-      "de-CH"
-    ],
-    "timeTableRef": "vacancies/01M9ZGTVCNSYKZNV5HZKCM0GWT/timeTables/87c19c12-426f-4d9e-a9a2-cf3b3c764cdb.pdf",
-    "vacancyType": "long",
-    "workingBlocks": [
-      "mondayMorning",
-      "tuesdayMorning",
-      "wednesdayMorning",
-      "thursdayMorning",
-      "fridayMorning",
-      "mondayAfternoon",
-      "tuesdayAfternoon",
-      "thursdayAfternoon"
-    ],
-    "numberOfOpenApplications": 0
   }
 ]
