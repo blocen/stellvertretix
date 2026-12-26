@@ -1,5 +1,83 @@
 [
   {
+    "id": "01MAQH5KZ8595BQGQ4CKSVZJSD",
+    "type": "vacancy",
+    "additionalInformation": "Vikariat vom 12.01.2027 bis 05.02.2027 an der 3. Klasse A - 16 WL, dienstag bis donnerstag, Pensum TF (türkis) plus 2 x 0,5ILZ plus 3 x 0.25 auffangzeit. Eine Einführung und Begleitung durch die Schulleitung ist gewährleistet.  Bei INteresse gerne melden",
+    "affectedTeacherIds": [],
+    "closedOrigin": null,
+    "closedTimestamp": null,
+    "closedReason": null,
+    "closedReasonDetail": null,
+    "createdTimestamp": 1798233575400,
+    "curriculum": "lehrplan21",
+    "endTimestamp": 1801699200000,
+    "grades": [
+      "thirdClass"
+    ],
+    "levelsDetailed": [
+      "levelLower"
+    ],
+    "minimumEducationStatus": "enrolled",
+    "modifiedTimestamp": 1798233575400,
+    "partialTakeoverPossible": true,
+    "pausedReason": null,
+    "pausedTimestamp": null,
+    "pensum": 16,
+    "publishTimestamp": 1798233575400,
+    "role": "class",
+    "school": {
+      "logo": null,
+      "email": "annemarie.rueegg@schulen.zuerich.ch",
+      "address": {
+        "city": "Zürich",
+        "canton": "zurich",
+        "street": "Maneggstrasse ",
+        "country": "Schweiz",
+        "zipCode": 8041,
+        "streetNr": "51",
+        "coordinates": {
+          "lat": 47.34052639999999,
+          "lng": 8.5202493
+        }
+      },
+      "culture": "de-CH",
+      "website": "https://www.stadt-zuerich.ch/content/schulen/de/allmend.html",
+      "lastName": "Rüegg",
+      "schoolId": "uTpgTnYMEWNKkOAWc1oMUjum0Pn1",
+      "firstName": "Annemarie ",
+      "schoolName": "Schule Allmend",
+      "phoneNumber": "079 753 61 46",
+      "organisationId": "LeGHxqCB4JoJlvIDlNvQ",
+      "directionInformation": "Standorte siehe unter dem nachstehenden link: https://www.stadt-zuerich.ch/schulen/de/allmend/ueberuns/standorte.html"
+    },
+    "schoolClass": {
+      "numberOfStudents": 21,
+      "additionalInformation": null
+    },
+    "startAsOfNow": false,
+    "startTimestamp": 1799712000000,
+    "subjects": [
+      "german",
+      "mathematics",
+      "music",
+      "english",
+      "natureHumanSociety"
+    ],
+    "teachingLanguages": [
+      "de-CH"
+    ],
+    "timeTableRef": "vacancies/01MAQH5KZ8595BQGQ4CKSVZJSD/timeTables/46c91c15-1bff-4105-a1af-57dca588fca1.pdf",
+    "vacancyType": "long",
+    "workingBlocks": [
+      "tuesdayMorning",
+      "wednesdayMorning",
+      "thursdayMorning",
+      "tuesdayAfternoon",
+      "thursdayAfternoon"
+    ],
+    "numberOfOpenApplications": 1
+  },
+  {
     "id": "01MAKJ6Z8HA2RR2QDHGEXEBZDB",
     "type": "vacancy",
     "additionalInformation": "07.30 resp. 08.20-11.55 Uhr / 13.45-15.20 resp. 16.15 Uhr / Mo 7 Lek, Di 7 Lek, Mi frei, Do 7 Lek, Fr 7 Lek / Optional beginn ab Montag 11. Januar 2027.",
@@ -82,7 +160,7 @@
       "thursdayAfternoon",
       "fridayAfternoon"
     ],
-    "numberOfOpenApplications": 0
+    "numberOfOpenApplications": 2
   },
   {
     "id": "01MAHSSM7BVHK2F65GQ0M6PRBD",
@@ -1182,7 +1260,7 @@
       "mondayAfternoon",
       "tuesdayAfternoon"
     ],
-    "numberOfOpenApplications": 0
+    "numberOfOpenApplications": 1
   },
   {
     "id": "01MA20ZMQM2JG3877K1CHN3PWD",
@@ -1511,93 +1589,6 @@
       "mondayAfternoon",
       "tuesdayAfternoon",
       "thursdayAfternoon"
-    ],
-    "numberOfOpenApplications": 0
-  },
-  {
-    "id": "01MA1FZWPSH8EGSPDP8185ZB8C",
-    "type": "vacancy",
-    "additionalInformation": "",
-    "affectedTeacherIds": [],
-    "closedOrigin": null,
-    "closedTimestamp": null,
-    "closedReason": null,
-    "closedReasonDetail": null,
-    "createdTimestamp": 1797494141657,
-    "curriculum": "lehrplan21",
-    "endTimestamp": 1802390400000,
-    "grades": [
-      "fifthClass"
-    ],
-    "levelsDetailed": [
-      "levelMiddle"
-    ],
-    "minimumEducationStatus": "enrolledWithBaseYear",
-    "modifiedTimestamp": 1797494141657,
-    "partialTakeoverPossible": false,
-    "pausedReason": null,
-    "pausedTimestamp": null,
-    "pensum": 28,
-    "publishTimestamp": 1797494141657,
-    "role": "class",
-    "school": {
-      "logo": null,
-      "email": "marco.boesch@buelach.ch",
-      "address": {
-        "city": "Bülach",
-        "canton": "zurich",
-        "street": "Leeweg",
-        "country": "Schweiz",
-        "zipCode": 8180,
-        "streetNr": "21",
-        "coordinates": {
-          "lat": 47.512291,
-          "lng": 8.5311091
-        }
-      },
-      "culture": "de-CH",
-      "website": "https://www.schule-buelach.ch/schulen/schule-allmend/",
-      "lastName": "Bösch",
-      "schoolId": "CcbFvDU1SgS66gNBKIlxWiIFvZ02",
-      "firstName": "Marco",
-      "schoolName": "Primarschule Allmend",
-      "phoneNumber": "+41 44 863 16 60",
-      "organisationId": "NN7c2yUeUdP8Qdmj5ZLl",
-      "directionInformation": ""
-    },
-    "schoolClass": {
-      "numberOfStudents": 22,
-      "additionalInformation": null
-    },
-    "startAsOfNow": false,
-    "startTimestamp": 1800835200000,
-    "subjects": [
-      "german",
-      "english",
-      "mathematics",
-      "sports",
-      "natureHumanSociety",
-      "fineArts",
-      "french",
-      "mediaAndComputerScience",
-      "religionsCulturesEthics",
-      "music"
-    ],
-    "teachingLanguages": [
-      "de-CH"
-    ],
-    "timeTableRef": "vacancies/01MA1FZWPSH8EGSPDP8185ZB8C/timeTables/0633ac55-29cb-4964-9f9b-222c1c123516.png",
-    "vacancyType": "long",
-    "workingBlocks": [
-      "mondayMorning",
-      "tuesdayMorning",
-      "wednesdayMorning",
-      "thursdayMorning",
-      "fridayMorning",
-      "mondayAfternoon",
-      "tuesdayAfternoon",
-      "thursdayAfternoon",
-      "fridayAfternoon"
     ],
     "numberOfOpenApplications": 0
   }
