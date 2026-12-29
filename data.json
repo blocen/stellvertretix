@@ -1,83 +1,5 @@
 [
   {
-    "id": "01MB10VF5TN2CH46JA692VQ0XH",
-    "type": "vacancy",
-    "additionalInformation": "nur ganzes Vikariat",
-    "affectedTeacherIds": [],
-    "closedOrigin": null,
-    "closedTimestamp": null,
-    "closedReason": null,
-    "closedReasonDetail": null,
-    "createdTimestamp": 1798552009914,
-    "curriculum": "lehrplan21",
-    "endTimestamp": 1801785600000,
-    "grades": [
-      "thirdClass"
-    ],
-    "levelsDetailed": [
-      "levelLower"
-    ],
-    "minimumEducationStatus": "enrolledWithBaseYear",
-    "modifiedTimestamp": 1798552009914,
-    "partialTakeoverPossible": false,
-    "pausedReason": null,
-    "pausedTimestamp": null,
-    "pensum": 16,
-    "publishTimestamp": 1798552009914,
-    "role": "class",
-    "school": {
-      "logo": null,
-      "email": "annemarie.rueegg@schulen.zuerich.ch",
-      "address": {
-        "city": "Zürich",
-        "canton": "zurich",
-        "street": "Maneggstrasse ",
-        "country": "Schweiz",
-        "zipCode": 8041,
-        "streetNr": "51",
-        "coordinates": {
-          "lat": 47.34052639999999,
-          "lng": 8.5202493
-        }
-      },
-      "culture": "de-CH",
-      "website": "https://www.stadt-zuerich.ch/content/schulen/de/allmend.html",
-      "lastName": "Rüegg",
-      "schoolId": "uTpgTnYMEWNKkOAWc1oMUjum0Pn1",
-      "firstName": "Annemarie ",
-      "schoolName": "Schule Allmend",
-      "phoneNumber": "079 753 61 46",
-      "organisationId": "LeGHxqCB4JoJlvIDlNvQ",
-      "directionInformation": "Standorte siehe unter dem nachstehenden link: https://www.stadt-zuerich.ch/schulen/de/allmend/ueberuns/standorte.html"
-    },
-    "schoolClass": {
-      "numberOfStudents": 20,
-      "additionalInformation": "Gutes Classroom Management "
-    },
-    "startAsOfNow": false,
-    "startTimestamp": 1799625600000,
-    "subjects": [
-      "natureHumanSociety",
-      "mathematics",
-      "english",
-      "german",
-      "music"
-    ],
-    "teachingLanguages": [
-      "de-CH"
-    ],
-    "timeTableRef": "vacancies/01MB10VF5TN2CH46JA692VQ0XH/timeTables/aee6b128-3cdb-4a53-91f1-0a696e712681.pdf",
-    "vacancyType": "long",
-    "workingBlocks": [
-      "tuesdayMorning",
-      "wednesdayMorning",
-      "thursdayMorning",
-      "tuesdayAfternoon",
-      "thursdayAfternoon"
-    ],
-    "numberOfOpenApplications": 0
-  },
-  {
     "id": "01MAY7KBXS683771YFDV4Y0XRV",
     "type": "vacancy",
     "additionalInformation": "Es handelt sich um 2 Lektionen (D&M) Gymivorbereitung, diese werden kommunal entlöhnt und eine D Lektion, welche kantonal entlöhnt wird.\\nD 13:30-14:15 (ist sehr autonom und es braucht kaum Absprachen mit der KLP)\\nGymivorbereitung 14:20-16:05",
@@ -224,7 +146,7 @@
       "tuesdayAfternoon",
       "thursdayAfternoon"
     ],
-    "numberOfOpenApplications": 3
+    "numberOfOpenApplications": 2
   },
   {
     "id": "01MAKJ6Z8HA2RR2QDHGEXEBZDB",
@@ -1587,6 +1509,84 @@
       "tuesdayAfternoon",
       "thursdayAfternoon"
     ],
-    "numberOfOpenApplications": 2
+    "numberOfOpenApplications": 0
+  },
+  {
+    "id": "01M9ZD4HXY2T1TT6TFQXB5NHRW",
+    "type": "vacancy",
+    "additionalInformation": "Schwimmunterricht am Freitag, alle zwei Wochen im Wechsel mit Sport, wird von einer Schwimmlehrerin durchgeführt. Als Lehrperson muss man die Klasse jedoch begleiten und unterstützt die Schwimmlehrerin im Hallenbad vom Beckenrand aus.",
+    "affectedTeacherIds": [],
+    "closedOrigin": null,
+    "closedTimestamp": null,
+    "closedReason": null,
+    "closedReasonDetail": null,
+    "createdTimestamp": 1797424039870,
+    "curriculum": "lehrplan21",
+    "endTimestamp": 1808438400000,
+    "grades": [
+      "secondClass",
+      "thirdClass"
+    ],
+    "levelsDetailed": [
+      "levelLower"
+    ],
+    "minimumEducationStatus": "enrolledWithBaseYear",
+    "modifiedTimestamp": 1797424039870,
+    "partialTakeoverPossible": false,
+    "pausedReason": null,
+    "pausedTimestamp": null,
+    "pensum": 12,
+    "publishTimestamp": 1797424039870,
+    "role": "class",
+    "school": {
+      "logo": null,
+      "email": "nico.meienberg@schuleschlieren.ch",
+      "address": {
+        "city": "Schlieren",
+        "canton": "zurich",
+        "street": "Schulstrasse",
+        "country": "Schweiz",
+        "zipCode": 8952,
+        "streetNr": "18",
+        "coordinates": {
+          "lat": 47.39673450000001,
+          "lng": 8.4525693
+        }
+      },
+      "culture": "de-CH",
+      "website": "schule.schlieren.ch/schulstrasse",
+      "lastName": "Meienberg",
+      "schoolId": "Sw1FUrXDs1h6Ff1Y9gKvZmou7io2",
+      "firstName": "Nico",
+      "schoolName": "Schule Schulstrasse",
+      "phoneNumber": "044 738 44 90",
+      "organisationId": "7xhOwB506KrlEDYO0jXr",
+      "directionInformation": ""
+    },
+    "schoolClass": {
+      "numberOfStudents": 22,
+      "additionalInformation": null
+    },
+    "startAsOfNow": false,
+    "startTimestamp": 1799280000000,
+    "subjects": [
+      "german",
+      "mathematics",
+      "natureHumanSociety",
+      "fineArts",
+      "sports"
+    ],
+    "teachingLanguages": [
+      "de-CH"
+    ],
+    "timeTableRef": "vacancies/01M9ZD4HXY2T1TT6TFQXB5NHRW/timeTables/80be57c3-895f-4229-b6ce-d0507d763304.pdf",
+    "vacancyType": "long",
+    "workingBlocks": [
+      "thursdayMorning",
+      "fridayMorning",
+      "thursdayAfternoon",
+      "fridayAfternoon"
+    ],
+    "numberOfOpenApplications": 1
   }
 ]
